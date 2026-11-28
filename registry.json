@@ -4027,6 +4027,20 @@
           "description": "将阶跃星辰 AI Studio 接入 CLIProxyAPI，支持流式响应、工具调用、图片输入与账号池，并提供一键无痕登录。"
         }
       }
+    },
+    {
+      "id": "claude-session-warmer",
+      "name": "Claude Session Warmer",
+      "description": "Starts Claude five-hour sessions on a daily schedule per account, and pings only when no real traffic opened the next window within a grace period.",
+      "author": "Deses",
+      "repository": "https://github.com/Deses/claude-session-warmer",
+      "homepage": "https://github.com/Deses/claude-session-warmer",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Scheduler",
+        "Claude"
+      ]
     }
   ]
 }

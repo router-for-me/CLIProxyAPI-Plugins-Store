@@ -4070,6 +4070,21 @@
           "description": "将每个请求路由至每周配额最先重置的 Claude 账号，优先消耗即将过期的额度。每次重置后自动重新排序，用尽额度的账号移至队尾，通过响应头实时更新用量，并在状态页展示各账号的消耗速度和重置时将被浪费的额度。支持仅观察模式。"
         }
       }
+    },
+    {
+      "id": "coding-plan-5h-quota-warmer",
+      "name": "AI Coding Plan 配额预热器",
+      "description": "按日程预热 CPA 托管账号，模型可输入或点选，同时支持手动 API Key。",
+      "author": "Becase",
+      "repository": "https://github.com/Becase/ai-coding-plan-5h-quota-warmer",
+      "tags": [
+        "warmup",
+        "codex",
+        "antigravity",
+        "coding plan",
+        "配额预热",
+        "预热"
+      ]
     }
   ]
 }

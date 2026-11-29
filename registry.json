@@ -4090,6 +4090,25 @@
           "description": "按日程预热 CPA 托管账号，模型可输入或点选，同时支持手动 API Key。"
         }
       }
+    },
+    {
+      "id": "claude-session-warmer",
+      "name": "Claude Session Warmer",
+      "description": "Starts Claude five-hour sessions on a daily schedule per account, and pings only when no real traffic opened the next window within a grace period.",
+      "author": "Deses",
+      "repository": "https://github.com/Deses/claude-session-warmer",
+      "homepage": "https://github.com/Deses/claude-session-warmer",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Scheduler",
+        "Claude"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "按每个账号的每日计划开启 Claude 五小时会话，且仅当宽限期内没有真实流量开启下一个窗口时才发送预热 ping。"
+        }
+      }
     }
   ]
 }

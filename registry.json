@@ -4070,6 +4070,20 @@
           "description": "将每个请求路由至每周配额最先重置的 Claude 账号，优先消耗即将过期的额度。每次重置后自动重新排序，用尽额度的账号移至队尾，通过响应头实时更新用量，并在状态页展示各账号的消耗速度和重置时将被浪费的额度。支持仅观察模式。"
         }
       }
+    },
+    {
+      "id": "claude-session-warmer",
+      "name": "Claude Session Warmer",
+      "description": "Starts Claude five-hour sessions on a daily schedule per account, and pings only when no real traffic opened the next window within a grace period.",
+      "author": "Deses",
+      "repository": "https://github.com/Deses/claude-session-warmer",
+      "homepage": "https://github.com/Deses/claude-session-warmer",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Scheduler",
+        "Claude"
+      ]
     }
   ]
 }

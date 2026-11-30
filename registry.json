@@ -4109,6 +4109,20 @@
           "description": "按每个账号的每日计划开启 Claude 五小时会话，且仅当宽限期内没有真实流量开启下一个窗口时才发送预热 ping。"
         }
       }
+    },
+    {
+      "id": "cpa-combo-access",
+      "name": "CPA Combo Access",
+      "description": "Create ordered model fallback combos and control which existing API keys can call combos or direct models.",
+      "author": "CPA Combo Access contributors",
+      "repository": "https://github.com/kazimshah39/cpa-plugin-combo-access",
+      "homepage": "https://github.com/kazimshah39/cpa-plugin-combo-access",
+      "license": "MIT",
+      "tags": [
+        "routing",
+        "model",
+        "access-control"
+      ]
     }
   ]
 }

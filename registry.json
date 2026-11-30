@@ -4122,7 +4122,12 @@
         "routing",
         "model",
         "access-control"
-      ]
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "创建有序的模型回退组合，并控制现有 API 密钥可调用组合还是直接模型。"
+        }
+      }
     }
   ]
 }

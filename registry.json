@@ -4128,7 +4128,7 @@
     {
       "id": "request-viewer",
       "name": "Request Viewer",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "Real-time AI conversation log viewer with Markdown rendering, manual-prompt task card grouping, inline safety check folding, 5h/7d quota estimation, WebSocket live push, and en/zh-TW/zh-CN i18n.",
       "author": "sfhsu",
       "repository": "https://github.com/sfhsu/cpa_request_viewer",

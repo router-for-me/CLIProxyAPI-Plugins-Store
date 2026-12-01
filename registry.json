@@ -3846,7 +3846,13 @@
       "logo": "https://raw.githubusercontent.com/RzMY/MistralBridge/main/logo.png",
       "homepage": "https://github.com/RzMY/MistralBridge",
       "license": "MIT",
-      "tags": ["Provider", "Mistral", "Management", "Usage", "Logs"],
+      "tags": [
+        "Provider",
+        "Mistral",
+        "Management",
+        "Usage",
+        "Logs"
+      ],
       "locales": {
         "zh-CN": {
           "description": "简洁、美观、易用的 Mistral 接入面板，将 Mistral API 接入 CLIProxyAPI，提供 OpenAI 兼容的 Chat Completions，支持凭证管理、模型映射与请求日志。"
@@ -3884,7 +3890,12 @@
       "repository": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "homepage": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "license": "MIT",
-      "tags": ["Auth", "Tailscale", "Network", "Identity"],
+      "tags": [
+        "Auth",
+        "Tailscale",
+        "Network",
+        "Identity"
+      ],
       "locales": {
         "zh-CN": {
           "description": "通过 Tailscale 身份认证 CPA 客户端：tailnet 设备按登录身份映射到 API 主体，无需 API key；支持主机 tailscaled、内嵌 tsnet 节点（适用于 Docker）或 Tailscale Serve 身份头。"
@@ -4000,7 +4011,11 @@
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
-      "tags": ["Provider", "Auth", "Quota"],
+      "tags": [
+        "Provider",
+        "Auth",
+        "Quota"
+      ],
       "locales": {
         "zh-CN": {
           "description": "将千问办公（QwenWork）接入 CLIProxyAPI：OAuth 设备码登录、14 个模型、流式与工具调用、图片输入和额度查询，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
@@ -4126,6 +4141,34 @@
       "locales": {
         "zh-CN": {
           "description": "创建有序的模型回退组合，并控制现有 API 密钥可调用组合还是直接模型。"
+        }
+      }
+    },
+    {
+      "id": "request-viewer",
+      "name": "Request Viewer",
+      "version": "1.1.4",
+      "description": "Real-time AI conversation log viewer with Markdown rendering, manual-prompt task card grouping, inline safety check folding, 5h/7d quota estimation, WebSocket live push, and en/zh-TW/zh-CN i18n.",
+      "author": "sfhsu",
+      "repository": "https://github.com/sfhsu/cpa_request_viewer",
+      "homepage": "https://github.com/sfhsu/cpa_request_viewer",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Logs",
+        "UI",
+        "Viewer",
+        "Markdown",
+        "WebSocket"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "对话记录查看器",
+          "description": "实时 AI 对话日志查看器，支持 Markdown 渲染、按手动提问合并自动工具步骤卡片、安全审查内联折叠、5小时/7天配额估算、WebSocket 实时推送与多语言界面（en / zh-TW / zh-CN）。"
+        },
+        "zh-TW": {
+          "name": "對話紀錄檢視器",
+          "description": "即時 AI 對話日誌檢視器，支援 Markdown 渲染、依手動提問合併自動工具步驟卡片、安全審查內嵌收折、5小時/7天額度推估、WebSocket 即時推送與多語系介面（en / zh-TW / zh-CN）。"
         }
       }
     }

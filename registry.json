@@ -4156,6 +4156,22 @@
           "description": "即時 AI 對話日誌檢視器，支援 Markdown 渲染、依手動提問合併自動工具步驟卡片、安全審查內嵌收折、5小時/7天額度推估、WebSocket 即時推送與多語系介面（en / zh-TW / zh-CN）。"
         }
       }
+    },
+    {
+      "id": "step-plan-oauth",
+      "name": "Step Plan OAuth",
+      "description": "Unofficial StepFun Step Plan provider with browser sign-in, account model discovery, streaming, and subscription credits. Windows amd64.",
+      "author": "wenbaolu6666-design",
+      "version": "0.1.0",
+      "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
+      "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-step-plan/v0.1.0/assets/logo.svg",
+      "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "oauth",
+        "quota"
+      ]
     }
   ]
 }

@@ -3846,7 +3846,13 @@
       "logo": "https://raw.githubusercontent.com/RzMY/MistralBridge/main/logo.png",
       "homepage": "https://github.com/RzMY/MistralBridge",
       "license": "MIT",
-      "tags": ["Provider", "Mistral", "Management", "Usage", "Logs"],
+      "tags": [
+        "Provider",
+        "Mistral",
+        "Management",
+        "Usage",
+        "Logs"
+      ],
       "locales": {
         "zh-CN": {
           "description": "简洁、美观、易用的 Mistral 接入面板，将 Mistral API 接入 CLIProxyAPI，提供 OpenAI 兼容的 Chat Completions，支持凭证管理、模型映射与请求日志。"
@@ -3884,7 +3890,12 @@
       "repository": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "homepage": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "license": "MIT",
-      "tags": ["Auth", "Tailscale", "Network", "Identity"],
+      "tags": [
+        "Auth",
+        "Tailscale",
+        "Network",
+        "Identity"
+      ],
       "locales": {
         "zh-CN": {
           "description": "通过 Tailscale 身份认证 CPA 客户端：tailnet 设备按登录身份映射到 API 主体，无需 API key；支持主机 tailscaled、内嵌 tsnet 节点（适用于 Docker）或 Tailscale Serve 身份头。"
@@ -4000,7 +4011,11 @@
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
-      "tags": ["Provider", "Auth", "Quota"],
+      "tags": [
+        "Provider",
+        "Auth",
+        "Quota"
+      ],
       "locales": {
         "zh-CN": {
           "description": "将千问办公（QwenWork）接入 CLIProxyAPI：OAuth 设备码登录、14 个模型、流式与工具调用、图片输入和额度查询，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
@@ -4175,6 +4190,30 @@
       "locales": {
         "zh-CN": {
           "description": "非官方阶跃星辰 Step Plan 插件，支持浏览器登录、按账号发现模型、流式调用与订阅积分查询。提供 Windows、Linux 与 macOS 的 amd64 和 arm64 安装包。"
+        }
+      }
+    },
+    {
+      "id": "session-pool",
+      "name": "Session Pool Manager",
+      "description": "Import, renew, and manage Claude web sessionKeys (sk-ant-sid02-...) and ChatGPT JWTs directly inside CLIProxyAPI's API pool, with per-account concurrency limiting, fast 429 failover, quota lookup, and an embedded CPAMC management page.",
+      "author": "skaduv",
+      "version": "0.1.0",
+      "repository": "https://github.com/skaduv/cpa-session-pool",
+      "logo": "https://raw.githubusercontent.com/skaduv/cpa-session-pool/v0.1.0/assets/logo.svg",
+      "homepage": "https://github.com/skaduv/cpa-session-pool",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Management",
+        "Claude",
+        "Codex",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "Session 池管理",
+          "description": "专业导入、无损续期并管理 Claude 网页 sessionKey（sk-ant-sid02-...）与 ChatGPT JWT，直连 CLIProxyAPI API 池。支持单号/全局高并发限流、429 毫秒级切号、额度查询与内嵌 CPAMC 管理页。"
         }
       }
     }

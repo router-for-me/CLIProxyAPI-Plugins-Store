@@ -4183,7 +4183,7 @@
       "name": "Mirasim OAuth",
       "description": "Unofficial Mirasim provider with browser OAuth sign-in, multi-account rotation, dynamic model discovery, streaming, and window/credit quota monitoring. Ships macOS, Linux, and Windows packages for amd64 and arm64.",
       "author": "baize7815",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "repository": "https://github.com/baize7815/cpa-plugin-mirasim-oauth",
       "logo": "https://raw.githubusercontent.com/baize7815/cpa-plugin-mirasim-oauth/main/assets/icon.png",
       "homepage": "https://github.com/baize7815/cpa-plugin-mirasim-oauth",

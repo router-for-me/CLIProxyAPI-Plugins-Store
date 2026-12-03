@@ -4177,6 +4177,27 @@
           "description": "非官方阶跃星辰 Step Plan 插件，支持浏览器登录、按账号发现模型、流式调用与订阅积分查询。提供 Windows、Linux 与 macOS 的 amd64 和 arm64 安装包。"
         }
       }
+    },
+    {
+      "id": "auto-limit-reset",
+      "name": "Auto Limit Reset",
+      "description": "Spends banked Claude and Codex limit resets for you: when every account of a provider is out of usage, and shortly before a reset would expire. Configurable rules, safety caps, a dry-run mode and a status page.",
+      "author": "nskha101",
+      "repository": "https://github.com/nskha101/cliproxy-auto-limit-reset",
+      "homepage": "https://github.com/nskha101/cliproxy-auto-limit-reset",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Claude",
+        "Codex",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "自动限额重置",
+          "description": "自动使用已存的 Claude 与 Codex 限额重置：当某个提供方的所有账号额度用尽时，或重置即将过期前自动兑换。支持自定义规则、安全上限、试运行模式和状态页面。"
+        }
+      }
     }
   ]
 }

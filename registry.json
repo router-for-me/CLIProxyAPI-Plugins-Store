@@ -2968,7 +2968,7 @@
       "name": "Daybreak Models",
       "description": "Adds the Daybreak Blue and Daybreak Red models to the CLIProxyAPI Codex model catalog.",
       "author": "esauvisky",
-      "version": "0.2.4",
+      "version": "0.2.3",
       "repository": "https://github.com/esauvisky/CLIProxyAPI-Daybreak-Plugin",
       "homepage": "https://github.com/esauvisky/CLIProxyAPI-Daybreak-Plugin",
       "license": "MIT",

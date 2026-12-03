@@ -810,19 +810,22 @@
     {
       "id": "model-router",
       "name": "Model Router",
-      "description": "Adds logical model aliases with priority or round-robin selection, cooldowns, and failover across CPA model targets.",
+      "description": "Logical model aliases and nested groups with priority or weighted round-robin, cooldowns, and failover across CPA providers. Built-in dashboard for SQLite token/cost analytics and live routing traces.",
       "author": "markhuangai",
       "repository": "https://github.com/markhuangai/cpa-plugin-model-router",
+      "logo": "https://raw.githubusercontent.com/markhuangai/cpa-plugin-model-router/main/assets/logo.svg",
       "homepage": "https://github.com/markhuangai/cpa-plugin-model-router",
       "license": "MIT",
       "tags": [
         "Router",
         "Model Router",
-        "Fallback"
+        "Fallback",
+        "Analytics",
+        "Dashboard"
       ],
       "locales": {
         "zh-CN": {
-          "description": "为 CPA 模型目标添加逻辑模型别名，支持按优先级或轮询选择、冷却隔离及故障转移。"
+          "description": "支持逻辑模型别名与嵌套分组，按优先级或加权轮询路由到指定提供商，并具备冷却隔离与自动故障转移；内置管理面板，提供 SQLite Token/费用分析与实时路由追踪。"
         }
       }
     },

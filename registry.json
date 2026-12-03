@@ -4177,6 +4177,27 @@
           "description": "非官方阶跃星辰 Step Plan 插件，支持浏览器登录、按账号发现模型、流式调用与订阅积分查询。提供 Windows、Linux 与 macOS 的 amd64 和 arm64 安装包。"
         }
       }
+    },
+    {
+      "id": "mirasim",
+      "name": "Mirasim OAuth",
+      "description": "Unofficial Mirasim provider with browser OAuth sign-in, multi-account rotation, dynamic model discovery, streaming, and window/credit quota monitoring. Ships macOS, Linux, and Windows packages for amd64 and arm64.",
+      "author": "baize7815",
+      "version": "0.1.0",
+      "repository": "https://github.com/baize7815/cpa-plugin-mirasim-oauth",
+      "logo": "https://raw.githubusercontent.com/baize7815/cpa-plugin-mirasim-oauth/main/assets/icon.png",
+      "homepage": "https://github.com/baize7815/cpa-plugin-mirasim-oauth",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "非官方 Mirasim 插件，支持浏览器 OAuth 登录（兼容云端回调粘贴）、多账号独立设备轮询、动态模型发现、流式调用与多窗口额度/积分监控。提供 macOS、Linux 与 Windows 的 amd64 和 arm64 安装包。"
+        }
+      }
     }
   ]
 }

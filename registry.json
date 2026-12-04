@@ -4245,6 +4245,25 @@
           "description": "通过官方 agy CLI 在 CPA 中使用 Google Antigravity 账号。"
         }
       }
+    },
+    {
+      "id": "cpa-quota-history",
+      "name": "CPA 额度历史",
+      "description": "Read-only Codex and Claude quota history with remaining quota, reset times, and per-account trends. Ships Linux, macOS, and Windows for both amd64 and arm64.",
+      "author": "onewesong",
+      "version": "0.1.2",
+      "repository": "https://github.com/onewesong/cpa-quota-history",
+      "homepage": "https://github.com/onewesong/cpa-quota-history",
+      "tags": [
+        "Quota",
+        "Codex",
+        "Claude"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "按账号查看 Codex 和 Claude 剩余额度、重置时间和历史趋势，数据保存在本地 SQLite。支持 Linux、macOS 和 Windows 的 amd64 与 arm64。"
+        }
+      }
     }
   ]
 }

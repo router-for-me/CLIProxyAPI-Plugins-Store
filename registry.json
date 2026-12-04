@@ -4177,6 +4177,25 @@
           "description": "非官方阶跃星辰 Step Plan 插件，支持浏览器登录、按账号发现模型、流式调用与订阅积分查询。提供 Windows、Linux 与 macOS 的 amd64 和 arm64 安装包。"
         }
       }
+    },
+    {
+      "id": "cpa-quota-history",
+      "name": "CPA 额度历史",
+      "description": "Read-only Codex and Claude quota history with remaining quota, reset times, and per-account trends. Ships Linux, macOS, and Windows for both amd64 and arm64.",
+      "author": "onewesong",
+      "version": "0.1.2",
+      "repository": "https://github.com/onewesong/cpa-quota-history",
+      "homepage": "https://github.com/onewesong/cpa-quota-history",
+      "tags": [
+        "Quota",
+        "Codex",
+        "Claude"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "按账号查看 Codex 和 Claude 剩余额度、重置时间和历史趋势，数据保存在本地 SQLite。支持 Linux、macOS 和 Windows 的 amd64 与 arm64。"
+        }
+      }
     }
   ]
 }

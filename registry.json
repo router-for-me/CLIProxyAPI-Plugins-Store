@@ -4227,6 +4227,24 @@
           "description": "非官方豆姐（Doujie）提供者外掛：提供國內版與 Dola 國際版兩個獨立帳號登入入口，以及 Windows 桌面工作階段匯入，支援模型探索、Anthropic Messages、OpenAI Chat Completions 與 Responses 原生執行，並顯示真實 5h/7d 配額視窗與重置卡。提供 macOS、Linux 與 Windows 的 amd64 和 arm64 安裝包。"
         }
       }
+    },
+    {
+      "id": "cpa-agy-relay",
+      "name": "AgyRelay",
+      "description": "Use Google Antigravity accounts in CLIProxyAPI through the official agy CLI.",
+      "author": "longafterx",
+      "repository": "https://github.com/longafterx/cpa-agy-relay",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Antigravity"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过官方 agy CLI 在 CPA 中使用 Google Antigravity 账号。"
+        }
+      }
     }
   ]
 }

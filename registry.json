@@ -4177,6 +4177,24 @@
           "description": "非官方阶跃星辰 Step Plan 插件，支持浏览器登录、按账号发现模型、流式调用与订阅积分查询。提供 Windows、Linux 与 macOS 的 amd64 和 arm64 安装包。"
         }
       }
+    },
+    {
+      "id": "cpa-image-redirect",
+      "name": "Image Redirect",
+      "description": "Adds OpenAI Images compatibility to image-generation endpoints, starting with Qwen Token Plan.",
+      "author": "XGHeaven",
+      "repository": "https://github.com/XGHeaven/cpa-image-redirect",
+      "license": "MIT",
+      "locales": {
+        "zh-CN": {
+          "name": "图片请求转发",
+          "description": "为生图端点提供 OpenAI Images API 兼容接口，首期支持千问 Token Plan。"
+        },
+        "zh-TW": {
+          "name": "圖片請求轉發",
+          "description": "為圖片生成端點提供 OpenAI Images API 相容介面，首期支援千問 Token Plan。"
+        }
+      }
     }
   ]
 }

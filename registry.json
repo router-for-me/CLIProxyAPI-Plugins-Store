@@ -4292,6 +4292,7 @@
       "description": "Adds browser sign-in with a DeepSeek account and account-backed DeepSeek models to CLIProxyAPI.",
       "author": "cmpdchtr",
       "repository": "https://github.com/cmpdchtr/DeepseekOAuth",
+      "logo": "https://raw.githubusercontent.com/cmpdchtr/DeepseekOAuth/main/assets/deepseek-oauth.svg",
       "tags": [
         "Provider",
         "OAuth",

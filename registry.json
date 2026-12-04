@@ -3994,8 +3994,8 @@
       "id": "qwenwork",
       "name": "QWork OAuth",
       "description": "QwenWork provider for CLIProxyAPI with OAuth device login, 14 native models, streaming tools and images, and quota lookup. Ships macOS, Linux and Windows builds (amd64 and arm64).",
-      "author": "王小帅",
-      "version": "0.2.1",
+      "author": "wangxiaoshuai136",
+      "version": "0.2.8",
       "repository": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
@@ -4175,6 +4175,53 @@
       "locales": {
         "zh-CN": {
           "description": "非官方阶跃星辰 Step Plan 插件，支持浏览器登录、按账号发现模型、流式调用与活动额度/订阅额度查询。提供 Windows、Linux 与 macOS 的 amd64 和 arm64 安装包。"
+        }
+      }
+    },
+    {
+      "id": "xiaoyiwork",
+      "name": "Xiaoyi OAuth",
+      "description": "Sign in with a Huawei account and use Xiaoyi cloud models directly in CLIProxyAPI. Shows AI points and plan quota, supports streaming and tool calls, and ships macOS, Linux, and Windows builds (amd64 and arm64).",
+      "author": "wangxiaoshuai136",
+      "version": "0.6.21",
+      "repository": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/main/icon.png",
+      "homepage": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Executor",
+        "OAuth"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "直接用华为账号登录（无需安装小艺Work），支持小艺云端模型、流式输出、工具调用、AI 积分与套餐额度显示；提供 macOS、Linux 与 Windows 的 amd64 和 arm64 安装包。"
+        }
+      }
+    },
+    {
+      "id": "doujie-oauth",
+      "name": "Doujie OAuth",
+      "description": "Unofficial Doujie (doubao) provider for CLIProxyAPI: explicit domestic and Dola account sign-in entries, Windows desktop session import, native Anthropic/Chat/Responses formats, quota windows and reset cards. Ships macOS, Linux, and Windows builds (amd64 and arm64).",
+      "author": "wangxiaoshuai136",
+      "version": "0.2.21",
+      "repository": "https://github.com/wangxiaoshuai136/doujie-oauth",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/doujie-oauth/main/assets/logo.png",
+      "homepage": "https://github.com/wangxiaoshuai136/doujie-oauth",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Quota",
+        "Doubao",
+        "Dola"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "非官方豆姐（Doujie）提供商插件：提供国内版、Dola 国际版两个独立账号登录入口以及 Windows 桌面会话导入，支持模型发现、Anthropic Messages、OpenAI Chat Completions 与 Responses 原生执行，并展示真实 5h/7d 配额窗口与重置卡核销。提供 macOS、Linux 与 Windows 的 amd64 和 arm64 安装包。"
+        },
+        "zh-TW": {
+          "description": "非官方豆姐（Doujie）提供者外掛：提供國內版與 Dola 國際版兩個獨立帳號登入入口，以及 Windows 桌面工作階段匯入，支援模型探索、Anthropic Messages、OpenAI Chat Completions 與 Responses 原生執行，並顯示真實 5h/7d 配額視窗與重置卡。提供 macOS、Linux 與 Windows 的 amd64 和 arm64 安裝包。"
         }
       }
     }

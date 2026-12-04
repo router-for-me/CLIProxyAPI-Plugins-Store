@@ -4177,6 +4177,24 @@
           "description": "非官方阶跃星辰 Step Plan 插件，支持浏览器登录、按账号发现模型、流式调用与订阅积分查询。提供 Windows、Linux 与 macOS 的 amd64 和 arm64 安装包。"
         }
       }
+    },
+    {
+      "id": "cpa-agy-relay",
+      "name": "AgyRelay",
+      "description": "Use Google Antigravity accounts in CLIProxyAPI through the official agy CLI.",
+      "author": "longafterx",
+      "repository": "https://github.com/longafterx/cpa-agy-relay",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Antigravity"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过官方 agy CLI 在 CPA 中使用 Google Antigravity 账号。"
+        }
+      }
     }
   ]
 }

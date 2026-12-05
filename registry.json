@@ -4285,6 +4285,28 @@
           "description": "自动使用已存的 Claude 与 Codex 限额重置：当某个提供方的所有账号额度用尽时，或重置即将过期前自动兑换。支持自定义规则、安全上限、试运行模式和状态页面。"
         }
       }
+    },
+    {
+      "id": "omc-stepcode-oauth",
+      "name": "OMC StepCode OAuth",
+      "description": "Brings StepCode client credentials and Step Plan quota into CLIProxyAPI with mainland and overseas OAuth, Anthropic Messages execution, Step Explore gifted access, and usage reporting.",
+      "author": "Neriah-Ado",
+      "version": "0.2.1",
+      "repository": "https://github.com/Neriah-Ado/omc-stepcode-oauth",
+      "logo": "https://raw.githubusercontent.com/Neriah-Ado/omc-stepcode-oauth/main/assets/logo.png",
+      "homepage": "https://github.com/Neriah-Ado/omc-stepcode-oauth",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Quota",
+        "StepCode"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "将 StepCode 客户端登录态和套餐额度接入 CLIProxyAPI，支持国内/海外 OAuth、Anthropic Messages 执行、Step Explore 赠送体验和额度查询。"
+        }
+      }
     }
   ]
 }

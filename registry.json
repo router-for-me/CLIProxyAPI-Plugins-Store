@@ -4307,6 +4307,25 @@
           "description": "将 StepCode 客户端登录态和套餐额度接入 CLIProxyAPI，支持国内/海外 OAuth、Anthropic Messages 执行、Step Explore 赠送体验和额度查询。"
         }
       }
+    },
+    {
+      "id": "client-usage",
+      "name": "CPA Client Usage",
+      "description": "Tracks usage by client API key, provider, model and upstream account. Includes Token and call trends, rankings, SQLite history, and CSV export.",
+      "author": "XuPaoYe",
+      "repository": "https://github.com/XuPaoYe/cpa-client-usage",
+      "homepage": "https://github.com/XuPaoYe/cpa-client-usage",
+      "license": "MIT",
+      "tags": [
+        "usage",
+        "analytics"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "客户端 Key 用量统计",
+          "description": "按客户端 Key、供应商、模型和上游账号统计 Token 与调用次数，提供趋势、排行、SQLite 历史和 CSV 导出。"
+        }
+      }
     }
   ]
 }

@@ -4307,6 +4307,14 @@
           "description": "将 StepCode 客户端登录态和套餐额度接入 CLIProxyAPI，支持国内/海外 OAuth、Anthropic Messages 执行、Step Explore 赠送体验和额度查询。"
         }
       }
+    },
+    {
+      "id": "cpa-codex-bps-bridge",
+      "name": "CPA Codex BPS Bridge",
+      "description": "Provides an independent BPS provider for CLIProxyAPI with a dedicated caller key, existing Codex model names, and client function calls.",
+      "author": "Sh4peshifting",
+      "repository": "https://github.com/Sh4peshifting/cpa-codex-bps-bridge",
+      "license": "MIT"
     }
   ]
 }

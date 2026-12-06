@@ -4314,6 +4314,7 @@
       "description": "Tracks usage by client API key, provider, model and upstream account. Includes Token and call trends, rankings, SQLite history, and CSV export.",
       "author": "XuPaoYe",
       "repository": "https://github.com/XuPaoYe/cpa-client-usage",
+      "logo": "https://raw.githubusercontent.com/XuPaoYe/cpa-client-usage/main/assets/logo.png",
       "homepage": "https://github.com/XuPaoYe/cpa-client-usage",
       "license": "MIT",
       "tags": [

@@ -4325,6 +4325,19 @@
           "description": "為圖片生成端點提供 OpenAI Images API 相容介面，首期支援千問 Token Plan。"
         }
       }
+    },
+    {
+      "id": "cpa-codex-bps-bridge",
+      "name": "CPA Codex BPS Bridge",
+      "description": "Provides an independent BPS provider for CLIProxyAPI with a dedicated caller key, existing Codex model names, and client function calls.",
+      "author": "Sh4peshifting",
+      "repository": "https://github.com/Sh4peshifting/cpa-codex-bps-bridge",
+      "license": "MIT",
+      "locales": {
+        "zh-CN": {
+          "description": "为 CLIProxyAPI 提供独立的 BPS Provider，使用专用调用密钥、现有的 Codex 模型名称，并支持客户端函数调用。"
+        }
+      }
     }
   ]
 }

@@ -4231,20 +4231,22 @@
     {
       "id": "cpa-agy-relay",
       "name": "AgyRelay",
-      "description": "Use Google Antigravity accounts in CLIProxyAPI through the official agy CLI.",
+      "description": "Use Google Antigravity models in CLIProxyAPI through the official agy CLI, with support for multiple accounts, streaming, and client tool calls.",
       "author": "longafterx",
       "repository": "https://github.com/longafterx/cpa-agy-relay",
       "license": "MIT",
       "tags": [
         "Provider",
         "OAuth",
-        "Antigravity"
+        "Antigravity",
+        "Gemini"
       ],
       "locales": {
         "zh-CN": {
-          "description": "通过官方 agy CLI 在 CPA 中使用 Google Antigravity 账号。"
+          "description": "通过官方的 agy 命令行工具，在 CLIProxyAPI 中使用 Google Antigravity 模型，支持多账号、流式传输和客户端工具调用。"
         }
-      }
+      },
+      "homepage": "https://github.com/longafterx/cpa-agy-relay#readme"
     },
     {
       "id": "cpa-quota-history",

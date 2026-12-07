@@ -4338,6 +4338,25 @@
           "description": "为 CLIProxyAPI 提供独立的 BPS Provider，使用专用调用密钥、现有的 Codex 模型名称，并支持客户端函数调用。"
         }
       }
+    },
+    {
+      "id": "cliproxy-gemini-web",
+      "name": "CLIProxy Gemini Web",
+      "description": "Google Gemini Web provider plugin with Chrome TLS/HTTP2 emulation, multi-protocol support (OpenAI, Anthropic, Responses, Gemini), real quota tracking, and session affinity.",
+      "author": "darwinikii",
+      "repository": "https://github.com/darwinikii/cliproxy-gemini-web",
+      "homepage": "https://github.com/darwinikii/cliproxy-gemini-web",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Gemini",
+        "Gemini Web"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "Google Gemini Web 提供商插件，支持 Chrome TLS/HTTP2 指纹模拟、多协议支持（OpenAI、Anthropic、Responses、Gemini）、真实配额跟踪和会话亲和性。"
+        }
+      }
     }
   ]
 }

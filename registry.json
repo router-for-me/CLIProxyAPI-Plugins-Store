@@ -4246,7 +4246,8 @@
           "description": "通过官方的 agy 命令行工具，在 CLIProxyAPI 中使用 Google Antigravity 模型，支持多账号、流式传输和客户端工具调用。"
         }
       },
-      "homepage": "https://github.com/longafterx/cpa-agy-relay#readme"
+      "homepage": "https://github.com/longafterx/cpa-agy-relay#readme",
+      "logo": "https://raw.githubusercontent.com/longafterx/cpa-agy-relay/main/internal/plugin/assets/agy-relay.svg"
     },
     {
       "id": "cpa-quota-history",

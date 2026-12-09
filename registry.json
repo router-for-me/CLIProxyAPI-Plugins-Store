@@ -4380,6 +4380,18 @@
           "description": "Google Gemini Web 提供商插件，支持 Chrome TLS/HTTP2 指纹模拟、多协议支持（OpenAI、Anthropic、Responses、Gemini）、真实配额跟踪和会话亲和性。"
         }
       }
+    },
+    {
+      "id": "cpa-gemini-images",
+      "name": "CPA Gemini Images",
+      "description": "Handles OpenAI Images JSON generation and edit requests using an existing Gemini image model via CPA host model execution.",
+      "author": "lihongjie224",
+      "repository": "https://github.com/lihongjie224/cpa-gemini-images",
+      "license": "MIT",
+      "tags": [
+        "Images",
+        "Gemini"
+      ]
     }
   ]
 }

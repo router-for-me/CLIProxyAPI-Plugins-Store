@@ -4380,6 +4380,25 @@
           "description": "Google Gemini Web 提供商插件，支持 Chrome TLS/HTTP2 指纹模拟、多协议支持（OpenAI、Anthropic、Responses、Gemini）、真实配额跟踪和会话亲和性。"
         }
       }
+    },
+    {
+      "id": "cpa-headroom",
+      "name": "CPA Headroom",
+      "description": "Compress eligible request text once with a separate Headroom service, reuse it across matching Combo Access fallbacks, and view savings in the Headroom dashboard.",
+      "author": "Kazim Shah",
+      "repository": "https://github.com/kazimshah39/cpa-headroom",
+      "homepage": "https://github.com/kazimshah39/cpa-headroom",
+      "license": "MIT",
+      "tags": [
+        "Interceptor",
+        "Compression",
+        "Statistics"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "使用独立的 Headroom 服务压缩符合条件的请求文本，在匹配的 Combo Access 回退中复用压缩结果，并通过 Headroom 看板查看节省量。"
+        }
+      }
     }
   ]
 }

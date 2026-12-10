@@ -4380,6 +4380,36 @@
           "description": "Google Gemini Web 提供商插件，支持 Chrome TLS/HTTP2 指纹模拟、多协议支持（OpenAI、Anthropic、Responses、Gemini）、真实配额跟踪和会话亲和性。"
         }
       }
+    },
+    {
+      "id": "cpa-coding",
+      "name": "CPACoding",
+      "description": "CLIProxyAPI v8 coding observability & routing hub: tracks tokens, prompt cache savings, live models.dev pricing, request/response/tool-call inspector, OmniRoute-style Combo Router, Auto Vision Routing, and 1-click CLI setup for Claude Code, Codex, OpenCode, Pi & DeepSeek Harness.",
+      "locales": {
+        "en": {
+          "description": "CLIProxyAPI v8 coding observability & routing hub: tracks tokens, prompt cache savings, live models.dev pricing, request/response/tool-call inspector, OmniRoute-style Combo Router, Auto Vision Routing, and 1-click CLI setup for Claude Code, Codex, OpenCode, Pi & DeepSeek Harness."
+        },
+        "zh-CN": {
+          "description": "面向 AI 编程的 CLIProxyAPI v8 遥测与路由插件：实时追踪 Token 与提示词缓存节省、动态同步 models.dev 定价、对话/工具调用日志检查、OmniRoute 风格组合路由、自动视觉路由，以及 Claude Code/Codex/OpenCode/Pi/DeepSeek Harness 一键配置。"
+        },
+        "vi": {
+          "description": "Plugin hỗ trợ coding cho CLIProxyAPI v8: thống kê token, cache hit & tiết kiệm chi phí, giá động từ models.dev, xem log tool calls/code/SSE, Combo Router kiểu OmniRoute, Auto Vision Routing và cấu hình nhanh cho Claude Code, Codex, OpenCode, Pi, DeepSeek Harness."
+        }
+      },
+      "author": "Hungs20",
+      "repository": "https://github.com/Hungs20/cpa-coding",
+      "homepage": "https://github.com/Hungs20/cpa-coding",
+      "license": "MIT",
+      "tags": [
+        "Coding",
+        "Dashboard",
+        "ComboRouter",
+        "Vision",
+        "Pricing",
+        "models.dev",
+        "Logs",
+        "SQLite"
+      ]
     }
   ]
 }

@@ -4429,6 +4429,25 @@
           "description": "使用独立的 Headroom 服务压缩符合条件的请求文本，在匹配的 Combo Access 回退中复用压缩结果，并通过 Headroom 看板查看节省量。"
         }
       }
+    },
+    {
+      "id": "weekly-quota-router",
+      "name": "Weekly Quota Router",
+      "description": "Set a weekly quota reserve for each Claude or Codex OAuth connection. See active requests and available fallbacks, and release a reserve until the next weekly reset.",
+      "author": "Thomas Witt",
+      "repository": "https://github.com/thomaswitt/cliproxyapi-quota-router",
+      "license": "MIT",
+      "tags": [
+        "Quota",
+        "Dashboard",
+        "Claude",
+        "Codex"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "为每个 Claude 或 Codex OAuth 连接设置每周配额预留。查看活动请求与可用的回退连接，并可在下一次每周重置前释放一次预留。"
+        }
+      }
     }
   ]
 }

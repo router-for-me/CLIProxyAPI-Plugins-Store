@@ -4380,6 +4380,20 @@
           "description": "Google Gemini Web 提供商插件，支持 Chrome TLS/HTTP2 指纹模拟、多协议支持（OpenAI、Anthropic、Responses、Gemini）、真实配额跟踪和会话亲和性。"
         }
       }
+    },
+    {
+      "id": "weekly-quota-router",
+      "name": "Weekly Quota Router",
+      "description": "Set a weekly quota reserve for each Claude or Codex OAuth connection. See active requests and available fallbacks, and release a reserve until the next weekly reset.",
+      "author": "Thomas Witt",
+      "repository": "https://github.com/thomaswitt/cliproxyapi-quota-router",
+      "license": "MIT",
+      "tags": [
+        "Quota",
+        "Dashboard",
+        "Claude",
+        "Codex"
+      ]
     }
   ]
 }

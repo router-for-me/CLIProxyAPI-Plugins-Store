@@ -4448,6 +4448,25 @@
           "description": "为每个 Claude 或 Codex OAuth 连接设置每周配额预留。查看活动请求与可用的回退连接，并可在下一次每周重置前释放一次预留。"
         }
       }
+    },
+    {
+      "id": "codex-quota-guard",
+      "name": "Codex Quota Guard",
+      "description": "Protects Codex OAuth five-hour and weekly quotas with configurable per-credential admission thresholds and automatic recovery after quota resets.",
+      "author": "TYzzt",
+      "repository": "https://github.com/TYzzt/codex-quota-guard",
+      "homepage": "https://github.com/TYzzt/codex-quota-guard",
+      "license": "MIT",
+      "tags": [
+        "Codex",
+        "Quota",
+        "Interceptor"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "按账号保护 Codex OAuth 的 5 小时和每周额度，支持可配置的请求准入阈值及额度重置后自动恢复。"
+        }
+      }
     }
   ]
 }

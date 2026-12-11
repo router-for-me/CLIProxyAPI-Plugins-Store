@@ -3994,11 +3994,11 @@
       }
     },
     {
-      "id": "qwenwork",
-      "name": "QWork OAuth",
+      "id": "qwork-oauth",
+      "name": "QWenwork OAuth",
       "description": "QwenWork provider for CLIProxyAPI with OAuth device login, 14 native models, streaming tools and images, and quota lookup. Ships macOS, Linux and Windows builds (amd64 and arm64).",
       "author": "wangxiaoshuai136",
-      "version": "0.2.8",
+      "version": "0.2.12",
       "repository": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
@@ -4011,11 +4011,11 @@
       }
     },
     {
-      "id": "step2api",
-      "name": "Step2API",
+      "id": "step-studio-oauth",
+      "name": "Step Studio OAuth",
       "description": "Connects StepFun AI Studio to CLIProxyAPI with streaming, tool calls, image input, an account pool, and one-click isolated-browser sign-in.",
       "author": "wenbaolu6666-design",
-      "version": "1.0.69",
+      "version": "1.0.78",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
       "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-step2api/main/assets/logo.png",
       "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
@@ -4161,11 +4161,11 @@
       }
     },
     {
-      "id": "step-plan-oauth",
-      "name": "Step Plan OAuth",
+      "id": "step-oauth",
+      "name": "Step OAuth",
       "description": "Unofficial StepFun Step Plan provider with browser sign-in, account model discovery, streaming, and campaign/subscription credits. Ships Windows, Linux, and macOS packages for amd64 and arm64.",
       "author": "wenbaolu6666-design",
-      "version": "0.1.3",
+      "version": "0.1.24",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
       "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-step-plan/main/assets/logo.svg",
       "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
@@ -4182,11 +4182,11 @@
       }
     },
     {
-      "id": "xiaoyiwork",
+      "id": "xiaoyiwork-oauth",
       "name": "Xiaoyi OAuth",
       "description": "Sign in with a Huawei account and use Xiaoyi cloud models directly in CLIProxyAPI. Shows AI points and plan quota, supports streaming and tool calls, and ships macOS, Linux, and Windows builds (amd64 and arm64).",
       "author": "wangxiaoshuai136",
-      "version": "0.6.21",
+      "version": "0.6.24",
       "repository": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/main/icon.png",
       "homepage": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",

@@ -4461,7 +4461,12 @@
         "oauth",
         "provider",
         "qwen-code"
-      ]
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "为 Qwen Code Plus 和 Pro 订阅提供浏览器登录、令牌刷新和账户模型。"
+        }
+      }
     }
   ]
 }

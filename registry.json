@@ -4467,6 +4467,24 @@
           "description": "为 Qwen Code Plus 和 Pro 订阅提供浏览器登录、令牌刷新和账户模型。"
         }
       }
+    },
+    {
+      "id": "auto-mode-review",
+      "name": "Auto Mode Review",
+      "description": "Server-side auto mode classifier for Claude Code. Reviews pending tool calls with a model served by CLIProxyAPI, so auto mode works when the session is routed to a non-Claude model.",
+      "author": "Logan Russell",
+      "repository": "https://github.com/lrussell887/cpa-plugin-auto-mode-review",
+      "license": "MIT",
+      "tags": [
+        "Interceptor",
+        "Claude",
+        "Security"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "Claude Code 自动模式的服务端分类器。使用 CLIProxyAPI 提供的模型审查待执行的工具调用，使自动模式在会话路由到非 Claude 模型时可用。"
+        }
+      }
     }
   ]
 }

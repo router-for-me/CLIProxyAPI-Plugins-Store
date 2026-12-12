@@ -4467,6 +4467,27 @@
           "description": "为 Qwen Code Plus 和 Pro 订阅提供浏览器登录、令牌刷新和账户模型。"
         }
       }
+    },
+    {
+      "id": "cpa-masking",
+      "name": "CPA Masking",
+      "description": "Reversible privacy masking for CLIProxyAPI: embeds 220+ Gitleaks secret rules, PII and custom redaction rules, in-process AstrLink Guard entity detection, deterministic placeholders, streaming SSE restoration, and a CPAMC-aligned control panel.",
+      "author": "ygq-future",
+      "repository": "https://github.com/ygq-future/cpa-masking",
+      "homepage": "https://github.com/ygq-future/cpa-masking",
+      "license": "MIT",
+      "tags": [
+        "masking",
+        "privacy",
+        "security",
+        "gitleaks",
+        "interceptor"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "可逆隐私脱敏插件：内置 220+ Gitleaks 密钥规则、PII 与自定义脱敏、进程内 AstrLink Guard 实体识别，通过确定性占位符在响应中原样还原，并提供与 CPAMC 对齐的控制面板。"
+        }
+      }
     }
   ]
 }

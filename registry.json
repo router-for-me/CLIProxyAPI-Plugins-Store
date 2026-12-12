@@ -4467,6 +4467,18 @@
           "description": "为 Qwen Code Plus 和 Pro 订阅提供浏览器登录、令牌刷新和账户模型。"
         }
       }
+    },
+    {
+      "id": "opencode-go-omni",
+      "name": "OpenCode Go Omni",
+      "description": "OpenCode Go subscription provider with four API protocols, automatic model discovery, routing, and quota management.",
+      "author": "way326",
+      "repository": "https://github.com/way326/opencode-go-omni",
+      "homepage": "https://github.com/way326/opencode-go-omni",
+      "license": "MIT",
+      "tags": [
+        "provider"
+      ]
     }
   ]
 }

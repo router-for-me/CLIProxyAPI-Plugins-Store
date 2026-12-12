@@ -3491,20 +3491,22 @@
     {
       "id": "cpa-mistral-normalizer",
       "name": "Mistral Reasoning Normalizer",
-      "description": "Makes Mistral reasoning output OpenAI-shaped: flattens the content chunk list (thinking + text) into content plus a reasoning_content string, streaming and non-streaming, so Responses, Claude and Gemini clients get clean text.",
+      "description": "Normalizes Mistral thinking/text chunks into OpenAI content and reasoning_content for streaming and non-streaming clients. v0.2.0 adds an opt-in Vibe request profile: scoped User-Agent plus post-translation metadata.call_source, preserving prompts, tools and caller metadata across Chat Completions, Messages and Responses.",
       "author": "batuhan4",
       "repository": "https://github.com/Batuhan4/cpa-mistral-normalizer",
       "homepage": "https://github.com/Batuhan4/cpa-mistral-normalizer",
       "license": "MIT",
       "tags": [
         "Response Normalizer",
+        "Request Normalizer",
+        "Request Interceptor",
         "Mistral",
         "Reasoning",
         "OpenAI Compatibility"
       ],
       "locales": {
         "zh-CN": {
-          "description": "让 Mistral 的推理输出符合 OpenAI 格式：将 content 分块列表（thinking + text）展平为 content 字符串和 reasoning_content 字符串，支持流式与非流式，使 Responses、Claude 和 Gemini 客户端获得干净的文本。"
+          "description": "将 Mistral 的 thinking/text 分块规范化为 OpenAI content 和 reasoning_content，支持流式与非流式。v0.2.0 新增可选的 Vibe 请求配置：限定模型的 User-Agent 与翻译后的 metadata.call_source，保留 Chat Completions、Messages 和 Responses 客户端的提示词、工具及已有元数据。"
         }
       }
     },

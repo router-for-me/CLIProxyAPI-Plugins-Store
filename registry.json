@@ -4469,6 +4469,23 @@
       }
     },
     {
+      "id": "opencode-go-omni",
+      "name": "OpenCode Go Omni",
+      "description": "OpenCode Go subscription provider with four API protocols, automatic model discovery, routing, and quota management.",
+      "author": "way326",
+      "repository": "https://github.com/way326/opencode-go-omni",
+      "homepage": "https://github.com/way326/opencode-go-omni",
+      "license": "MIT",
+      "tags": [
+        "provider"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "OpenCode Go 订阅服务提供商，支持四种 API 协议、自动模型发现、路由和配额管理。"
+        }
+      }
+    },
+    {
       "id": "auto-mode-review",
       "name": "Auto Mode Review",
       "description": "Server-side auto mode classifier for Claude Code. Reviews pending tool calls with a model served by CLIProxyAPI, so auto mode works when the session is routed to a non-Claude model.",
@@ -4483,23 +4500,6 @@
       "locales": {
         "zh-CN": {
           "description": "Claude Code 自动模式的服务端分类器。使用 CLIProxyAPI 提供的模型审查待执行的工具调用，使自动模式在会话路由到非 Claude 模型时可用。"
-        }
-      }
-    },
-    {
-      "id": "opencode-go-omni",
-      "name": "OpenCode Go Omni",
-      "description": "OpenCode Go subscription provider with four API protocols, automatic model discovery, routing, and quota management.",
-      "author": "way326",
-      "repository": "https://github.com/way326/opencode-go-omni",
-      "homepage": "https://github.com/way326/opencode-go-omni",
-      "license": "MIT",
-      "tags": [
-        "provider"
-      ],
-      "locales": {
-        "zh-CN": {
-          "description": "OpenCode Go 订阅服务提供商，支持四种 API 协议、自动模型发现、路由和配额管理。"
         }
       }
     }

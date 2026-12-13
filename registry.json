@@ -4525,6 +4525,25 @@
           "description": "Claude Code 自动模式的服务端分类器。使用 CLIProxyAPI 提供的模型审查待执行的工具调用，使自动模式在会话路由到非 Claude 模型时可用。"
         }
       }
+    },
+    {
+      "id": "codex-quota-guard",
+      "name": "Codex Quota Guard",
+      "description": "Protects Codex OAuth five-hour and weekly quotas with configurable per-credential admission thresholds and automatic recovery after quota resets.",
+      "author": "TYzzt",
+      "repository": "https://github.com/TYzzt/codex-quota-guard",
+      "homepage": "https://github.com/TYzzt/codex-quota-guard",
+      "license": "MIT",
+      "tags": [
+        "Codex",
+        "Quota",
+        "Interceptor"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "按账号保护 Codex OAuth 的 5 小时和每周额度，支持可配置的请求准入阈值及额度重置后自动恢复。"
+        }
+      }
     }
   ]
 }

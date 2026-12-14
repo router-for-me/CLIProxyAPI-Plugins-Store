@@ -4544,6 +4544,27 @@
           "description": "按账号保护 Codex OAuth 的 5 小时和每周额度，支持可配置的请求准入阈值及额度重置后自动恢复。"
         }
       }
+    },
+    {
+      "id": "cloudbase-ai",
+      "name": "Tencent CloudBase AI",
+      "description": "Connects Tencent CloudBase AI text models to CLIProxyAPI with static model routing, streaming, tool calls, and a resource-pack panel covering growth-plan quotas and source-governance rules.",
+      "author": "wenbaolu6666-design",
+      "version": "0.1.0",
+      "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-cloudbase-ai",
+      "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-cloudbase-ai/main/assets/logo.svg",
+      "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-cloudbase-ai",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Management",
+        "CloudBase"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "将腾讯云开发（CloudBase）AI 文本模型接入 CLIProxyAPI，支持非流式与 SSE 流式、工具调用及自定义模型前缀；内置“云开发 AI 资源包”面板查看一期/二期额度、模型清单与来源治理提醒。注意 2026-12-21 起 CPA 直连不抵扣成长计划赠送额度。"
+        }
+      }
     }
   ]
 }

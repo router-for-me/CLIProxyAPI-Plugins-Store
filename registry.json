@@ -4567,6 +4567,31 @@
       }
     },
     {
+      "id": "cpa-typesafe",
+      "name": "TypeSafe (Jev)",
+      "description": "Adds TypeSafe Jev System One decisions support with per-credential settings, real balance/quota via console cookie, and a management UI.",
+      "author": "dantetemplar",
+      "version": "0.6.0",
+      "repository": "https://github.com/dantetemplar/cpa-plugin-typesafe",
+      "logo": "https://raw.githubusercontent.com/dantetemplar/cpa-plugin-typesafe/main/logo.svg",
+      "homepage": "https://github.com/dantetemplar/cpa-plugin-typesafe",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Executor",
+        "Quota",
+        "Management"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "为 CLIProxyAPI 添加 TypeSafe Jev System One 决策支持，支持按凭证独立设置、通过控制台 Cookie 获取真实余额与额度，并提供管理界面。"
+        },
+        "ru-RU": {
+          "description": "Плагин TypeSafe Jev для CLIProxyAPI: per-credential настройки, квота и реальный баланс через console cookie, страница управления."
+        }
+      }
+    },
+    {
       "id": "codex-quota-ping",
       "name": "Codex Quota Ping",
       "description": "Sends one short Codex request after an unused five-hour quota window resets, with per-account opt-in.",

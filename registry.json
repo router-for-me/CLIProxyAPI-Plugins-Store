@@ -4567,6 +4567,25 @@
       }
     },
     {
+      "id": "secretguard",
+      "name": "secretguard",
+      "description": "Replaces secrets in model API requests, such as API keys, tokens, private keys, and passwords in URLs, with stable placeholders before the request leaves CLIProxyAPI. Puts the real values back in answers and tool calls, and blocks a request that it cannot check. Needs CLIProxyAPI v8.1.27 or later.",
+      "author": "OnCloud125252",
+      "repository": "https://github.com/OnCloud125252/cpa-secretguard",
+      "homepage": "https://github.com/OnCloud125252/cpa-secretguard",
+      "license": "AGPL-3.0-only",
+      "tags": [
+        "Security",
+        "Privacy",
+        "Interceptor"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "在请求离开 CLIProxyAPI 之前，把模型 API 请求中的密钥（例如 API key、token、私钥和 URL 中的密码）替换为稳定的占位符。回复和工具调用中会还原真实值，无法检查的请求会被拦截。需要 CLIProxyAPI v8.1.27 或更新版本。"
+        }
+      }
+    },
+    {
       "id": "cpa-codex-importer",
       "name": "Codex Account Importer",
       "description": "Batch-imports Codex accounts through a web panel: runs OAuth sign-in with password + TOTP, handles SMS/WhatsApp phone verification with optional HeroSMS auto-receive or manual rentals, and saves credentials to CLIProxyAPI.",

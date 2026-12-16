@@ -4567,6 +4567,23 @@
       }
     },
     {
+      "id": "codex-quota-ping",
+      "name": "Codex Quota Ping",
+      "description": "Sends one short Codex request after an unused five-hour quota window resets, with per-account opt-in.",
+      "author": "luuhung93",
+      "repository": "https://github.com/luuhung93/codex-quota-ping",
+      "license": "MIT",
+      "tags": [
+        "codex",
+        "quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "在未使用的五小时 Codex 额度窗口重置后发送一次短请求，支持按账号单独启用。"
+        }
+      }
+    },
+    {
       "id": "secretguard",
       "name": "secretguard",
       "description": "Replaces secrets in model API requests, such as API keys, tokens, private keys, and passwords in URLs, with stable placeholders before the request leaves CLIProxyAPI. Puts the real values back in answers and tool calls, and blocks a request that it cannot check. Needs CLIProxyAPI v8.1.27 or later.",

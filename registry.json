@@ -4565,6 +4565,25 @@
           "description": "将腾讯云开发（CloudBase）AI 文本模型接入 CLIProxyAPI，支持非流式与 SSE 流式、工具调用及自定义模型前缀；内置“云开发 AI 资源包”面板查看一期/二期额度、模型清单与来源治理提醒。注意 2026-12-21 起 CPA 直连不抵扣成长计划赠送额度。"
         }
       }
+    },
+    {
+      "id": "secretguard",
+      "name": "secretguard",
+      "description": "Replaces secrets in model API requests, such as API keys, tokens, private keys, and passwords in URLs, with stable placeholders before the request leaves CLIProxyAPI. Puts the real values back in answers and tool calls, and blocks a request that it cannot check. Needs CLIProxyAPI v8.1.27 or later.",
+      "author": "OnCloud125252",
+      "repository": "https://github.com/OnCloud125252/cpa-secretguard",
+      "homepage": "https://github.com/OnCloud125252/cpa-secretguard",
+      "license": "AGPL-3.0-only",
+      "tags": [
+        "Security",
+        "Privacy",
+        "Interceptor"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "在请求离开 CLIProxyAPI 之前，把模型 API 请求中的密钥（例如 API key、token、私钥和 URL 中的密码）替换为稳定的占位符。回复和工具调用中会还原真实值，无法检查的请求会被拦截。需要 CLIProxyAPI v8.1.27 或更新版本。"
+        }
+      }
     }
   ]
 }

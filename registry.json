@@ -3851,7 +3851,13 @@
       "logo": "https://raw.githubusercontent.com/RzMY/MistralBridge/main/logo.png",
       "homepage": "https://github.com/RzMY/MistralBridge",
       "license": "MIT",
-      "tags": ["Provider", "Mistral", "Management", "Usage", "Logs"],
+      "tags": [
+        "Provider",
+        "Mistral",
+        "Management",
+        "Usage",
+        "Logs"
+      ],
       "locales": {
         "zh-CN": {
           "description": "简洁、美观、易用的 Mistral 接入面板，将 Mistral API 接入 CLIProxyAPI，提供 OpenAI 兼容的 Chat Completions，支持凭证管理、模型映射与请求日志。"
@@ -3889,7 +3895,12 @@
       "repository": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "homepage": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "license": "MIT",
-      "tags": ["Auth", "Tailscale", "Network", "Identity"],
+      "tags": [
+        "Auth",
+        "Tailscale",
+        "Network",
+        "Identity"
+      ],
       "locales": {
         "zh-CN": {
           "description": "通过 Tailscale 身份认证 CPA 客户端：tailnet 设备按登录身份映射到 API 主体，无需 API key；支持主机 tailscaled、内嵌 tsnet 节点（适用于 Docker）或 Tailscale Serve 身份头。"
@@ -4005,7 +4016,11 @@
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
-      "tags": ["Provider", "Auth", "Quota"],
+      "tags": [
+        "Provider",
+        "Auth",
+        "Quota"
+      ],
       "locales": {
         "zh-CN": {
           "description": "将千问办公（QwenWork）接入 CLIProxyAPI：OAuth 设备码登录、14 个模型、流式与工具调用、图片输入和额度查询，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
@@ -4565,6 +4580,20 @@
           "description": "将腾讯云开发（CloudBase）AI 文本模型接入 CLIProxyAPI，支持非流式与 SSE 流式、工具调用及自定义模型前缀；内置“云开发 AI 资源包”面板查看一期/二期额度、模型清单与来源治理提醒。注意 2026-12-21 起 CPA 直连不抵扣成长计划赠送额度。"
         }
       }
+    },
+    {
+      "id": "llm-council",
+      "name": "LLM Council",
+      "description": "Karpathy-style 3-stage LLM Council (parallel Stage 1 opinions, anonymized Stage 2 peer review and consensus ranking, and streamed Stage 3 Chairman synthesis) running natively inside CLIProxyAPI with automatic live-catalog discovery, tool-loop locking, and a built-in visual configuration and tabbed deliberation inspector panel.",
+      "author": "girayk",
+      "repository": "https://github.com/girayk/cpa-plugin-llm-council",
+      "homepage": "https://github.com/girayk/cpa-plugin-llm-council",
+      "license": "MIT",
+      "tags": [
+        "Router",
+        "Orchestrator",
+        "Management"
+      ]
     }
   ]
 }

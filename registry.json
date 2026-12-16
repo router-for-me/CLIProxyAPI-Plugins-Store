@@ -4565,6 +4565,27 @@
           "description": "将腾讯云开发（CloudBase）AI 文本模型接入 CLIProxyAPI，支持非流式与 SSE 流式、工具调用及自定义模型前缀；内置“云开发 AI 资源包”面板查看一期/二期额度、模型清单与来源治理提醒。注意 2026-12-21 起 CPA 直连不抵扣成长计划赠送额度。"
         }
       }
+    },
+    {
+      "id": "cpa-codex-importer",
+      "name": "Codex Account Importer",
+      "description": "Batch-imports Codex accounts through a web panel: runs OAuth sign-in with password + TOTP, handles SMS/WhatsApp phone verification with optional HeroSMS auto-receive or manual rentals, and saves credentials to CLIProxyAPI.",
+      "author": "HuangYincan",
+      "version": "0.2.8",
+      "repository": "https://github.com/HuangYincan/cpa-codex-importer",
+      "homepage": "https://github.com/HuangYincan/cpa-codex-importer",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Codex",
+        "Import"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "Codex 账号导入",
+          "description": "在面板中批量导入 Codex 账号：执行密码 + TOTP 的 OAuth 登录，支持短信/WhatsApp 手机验证、HeroSMS 自动接码与手动租号，并将凭证写入 CLIProxyAPI。"
+        }
+      }
     }
   ]
 }

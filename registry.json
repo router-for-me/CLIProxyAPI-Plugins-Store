@@ -4647,6 +4647,26 @@
           "description": "在面板中批量导入 Codex 账号：执行密码 + TOTP 的 OAuth 登录，支持短信/WhatsApp 手机验证、HeroSMS 自动接码与手动租号，并将凭证写入 CLIProxyAPI。"
         }
       }
+    },
+    {
+      "id": "cpa-credential-splitter",
+      "name": "CPA Credential Importer",
+      "description": "Extracts JSON credentials from mixed text in a CPAMC plugin page. Preview accounts and skipped records, then import each credential as a separate CLIProxyAPI auth file.",
+      "author": "JemmyIndex",
+      "repository": "https://github.com/JemmyIndex/cpa-credential-splitter",
+      "homepage": "https://github.com/JemmyIndex/cpa-credential-splitter",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Import",
+        "JSON"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "CPA 凭证导入",
+          "description": "在 CPAMC 插件页面粘贴混合文本，提取 JSON 凭证并预览账号和跳过的记录，再将每条凭证导入为独立的 CPA 认证文件。"
+        }
+      }
     }
   ]
 }

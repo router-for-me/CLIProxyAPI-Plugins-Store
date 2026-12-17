@@ -4647,6 +4647,27 @@
           "description": "在面板中批量导入 Codex 账号：执行密码 + TOTP 的 OAuth 登录，支持短信/WhatsApp 手机验证、HeroSMS 自动接码与手动租号，并将凭证写入 CLIProxyAPI。"
         }
       }
+    },
+    {
+      "id": "mcp-bridge",
+      "name": "MCP Bridge",
+      "description": "Native Streamable HTTP MCP (JSON-RPC 2.0) server plugin mounted at /v0/management/mcp. Exposes CLIProxyAPI models to MCP clients such as Claude Code with built-in routing, council, cross-review, fallback, parallel comparison, and cross-client session handoff tools, plus a live management panel.",
+      "author": "girayk",
+      "repository": "https://github.com/girayk/cpa-plugin-mcp",
+      "logo": "https://raw.githubusercontent.com/girayk/cpa-plugin-mcp/main/logo.png",
+      "homepage": "https://github.com/girayk/cpa-plugin-mcp",
+      "license": "MIT",
+      "tags": [
+        "MCP",
+        "Management",
+        "Claude",
+        "Bridge"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "挂载在 /v0/management/mcp 的原生 Streamable HTTP MCP（JSON-RPC 2.0）服务端插件。通过内置路由、委员会、交叉评审、故障回退、并行对比与跨客户端会话交接工具，将 CLIProxyAPI 模型暴露给 Claude Code 等 MCP 客户端，并附带实时管理面板。"
+        }
+      }
     }
   ]
 }

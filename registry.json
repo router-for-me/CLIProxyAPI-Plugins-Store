@@ -4730,6 +4730,26 @@
           "description": "面向 CLIProxyAPI v8 的原生 QwenCloud（个人 Token Plan 与按量付费）提供商插件。提供本地两步式 OAuth 风格登录页面（输入 API Key 自动匹配 OpenAI 兼容网关，并可选通过 QwenCloud OAuth 设备流绑定真实额度查询）、实时 Token Plan 模型目录发现、流式与非流式调用执行以及原生 Quota Management 配额管理集成。"
         }
       }
+    },
+    {
+      "id": "cpa-credential-splitter",
+      "name": "CPA Credential Importer",
+      "description": "Extracts JSON credentials from mixed text in a CPAMC plugin page. Preview accounts and skipped records, then import each credential as a separate CLIProxyAPI auth file.",
+      "author": "JemmyIndex",
+      "repository": "https://github.com/JemmyIndex/cpa-credential-splitter",
+      "homepage": "https://github.com/JemmyIndex/cpa-credential-splitter",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Import",
+        "JSON"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "CPA 凭证导入",
+          "description": "在 CPAMC 插件页面粘贴混合文本，提取 JSON 凭证并预览账号和跳过的记录，再将每条凭证导入为独立的 CPA 认证文件。"
+        }
+      }
     }
   ]
 }

@@ -4651,9 +4651,10 @@
     {
       "id": "llm-council",
       "name": "LLM Council",
-      "description": "Karpathy-style 3-stage LLM Council (parallel Stage 1 opinions, anonymized Stage 2 peer review and consensus ranking, and streamed Stage 3 Chairman synthesis) running natively inside CLIProxyAPI with automatic live-catalog discovery, tool-loop locking, and a built-in visual configuration and tabbed deliberation inspector panel.",
+      "description": "Karpathy-style 3-stage LLM Council (parallel Stage 1 opinions, anonymized Stage 2 peer review and consensus ranking, and streamed Stage 3 Chairman synthesis) running natively inside CLIProxyAPI with live-catalog discovery, per-member timeouts and quorum, Debate Mode personas, consensus short-circuit, reusable presets, and a built-in deliberation inspector panel.",
       "author": "girayk",
       "repository": "https://github.com/girayk/cpa-plugin-llm-council",
+      "logo": "https://raw.githubusercontent.com/girayk/cpa-plugin-llm-council/main/logo.png",
       "homepage": "https://github.com/girayk/cpa-plugin-llm-council",
       "license": "MIT",
       "tags": [
@@ -4663,7 +4664,7 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "在 CLIProxyAPI 进程内原生运行的 Karpathy 风格三阶段 LLM 委员会插件（第一阶段并行观点、第二阶段匿名同行评审与共识排名、第三阶段主席流式综合），支持实时目录自动发现、工具调用循环锁定，并内置可视化配置与分页审议检查面板。"
+          "description": "在 CLIProxyAPI 进程内原生运行的 Karpathy 风格三阶段 LLM 委员会插件（第一阶段并行观点、第二阶段匿名同行评审与共识排名、第三阶段主席流式综合），支持实时目录自动发现、单成员超时与法定人数、辩论模式角色、共识短路、可复用预设及内置审议检查面板。"
         }
       }
     }

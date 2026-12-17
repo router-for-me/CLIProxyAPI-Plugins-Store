@@ -4647,6 +4647,27 @@
           "description": "在面板中批量导入 Codex 账号：执行密码 + TOTP 的 OAuth 登录，支持短信/WhatsApp 手机验证、HeroSMS 自动接码与手动租号，并将凭证写入 CLIProxyAPI。"
         }
       }
+    },
+    {
+      "id": "qwencloud",
+      "name": "QwenCloud (Token Plan)",
+      "description": "Native CLIProxyAPI v8 provider plugin for QwenCloud Personal Token Plan and Pay-as-you-go accounts. Adds a local 2-step OAuth-style login flow (API key with automatic OpenAI-compatible gateway detection plus optional QwenCloud OAuth device flow for real quota tracking), live Token Plan model catalog discovery, streaming and non-streaming execution, and native Quota Management integration.",
+      "author": "girayk",
+      "repository": "https://github.com/girayk/cpa-qwen-code",
+      "logo": "https://raw.githubusercontent.com/girayk/cpa-qwen-code/main/logo.png",
+      "homepage": "https://github.com/girayk/cpa-qwen-code",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Qwen",
+        "Quota",
+        "OAuth"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "面向 CLIProxyAPI v8 的原生 QwenCloud（个人 Token Plan 与按量付费）提供商插件。提供本地两步式 OAuth 风格登录页面（输入 API Key 自动匹配 OpenAI 兼容网关，并可选通过 QwenCloud OAuth 设备流绑定真实额度查询）、实时 Token Plan 模型目录发现、流式与非流式调用执行以及原生 Quota Management 配额管理集成。"
+        }
+      }
     }
   ]
 }

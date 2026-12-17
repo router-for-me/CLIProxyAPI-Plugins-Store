@@ -4647,6 +4647,27 @@
           "description": "在面板中批量导入 Codex 账号：执行密码 + TOTP 的 OAuth 登录，支持短信/WhatsApp 手机验证、HeroSMS 自动接码与手动租号，并将凭证写入 CLIProxyAPI。"
         }
       }
+    },
+    {
+      "id": "smart-auto-router",
+      "name": "Smart Auto Router",
+      "description": "Quality-first native auto-router that dynamically selects model families and reasoning tiers (low/medium/high/xhigh) with fast in-process LLM triage, warm-cache stickiness, tool-loop locking, cross-family review, thinking-block sanitization, automatic 429/5xx fallback and cooldown circuit breaker, routing metrics, and a built-in visual configuration panel.",
+      "author": "girayk",
+      "repository": "https://github.com/girayk/cpa-plugin-smart-auto-router",
+      "logo": "https://raw.githubusercontent.com/girayk/cpa-plugin-smart-auto-router/main/logo.png",
+      "homepage": "https://github.com/girayk/cpa-plugin-smart-auto-router",
+      "license": "MIT",
+      "tags": [
+        "Router",
+        "Model Router",
+        "Fallback",
+        "Management"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "质量优先的原生智能路由插件，通过进程内快速 LLM 分类、热缓存粘性、工具调用循环锁定、跨模型家族评审、思考块清理、429/5xx 自动回退与冷却熔断、路由指标统计，动态选择模型家族与推理级别（low/medium/high/xhigh），并内置可视化配置与决策面板。"
+        }
+      }
     }
   ]
 }

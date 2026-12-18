@@ -4750,6 +4750,21 @@
           "description": "在 CPAMC 插件页面粘贴混合文本，提取 JSON 凭证并预览账号和跳过的记录，再将每条凭证导入为独立的 CPA 认证文件。"
         }
       }
+    },
+    {
+      "id": "fairshare",
+      "name": "Fair Share",
+      "description": "Gives each teammate their own API key, with dollar, running-request, per-minute and model limits on top of the pooled accounts. Includes a usage page and one-command agent setup for Mac, Linux and Windows.",
+      "author": "isinghmitesh",
+      "repository": "https://github.com/isinghmitesh/cpa-plugin-fairshare",
+      "logo": "https://raw.githubusercontent.com/isinghmitesh/cpa-plugin-fairshare/main/logo.svg",
+      "homepage": "https://github.com/isinghmitesh/cpa-plugin-fairshare",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Quota",
+        "Access Control"
+      ]
     }
   ]
 }

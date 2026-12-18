@@ -4773,6 +4773,27 @@
           "description": "面向 CLIProxyAPI 的多厂商免费层 AI 插件：集成 WorkBuddy 与 WorkBuddy AI OAuth、MiniMax Code 中国版/国际版 OAuth、Google AI Studio 本机浏览器 OAuth、SenseNova 公测免费 API、ModelScope API-Inference 和 OpenCode Zen 免费模型，提供模型发现、OpenAI 兼容对话执行、标准化配额、可选 WorkBuddy 服务端自动化以及图形化管理控制台。"
         }
       }
+    },
+    {
+      "id": "keyring",
+      "name": "CPA Keyring",
+      "description": "Per-client-key names and notes stored server-side, binding of each CPA API key to specific upstream credentials (enforced via two-layer scheduler.pick + request.intercept_after checks when the plugin is enabled), model allow/deny with wildcards, and per-key filtered /v1/models lists across OpenAI, Claude, Gemini and Codex formats, with a management page.",
+      "author": "iiimabbie",
+      "repository": "https://github.com/iiimabbie/cpa-keyring",
+      "logo": "https://raw.githubusercontent.com/iiimabbie/cpa-keyring/main/logo.png",
+      "homepage": "https://github.com/iiimabbie/cpa-keyring",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Access",
+        "Routing"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "CPA Keyring 密钥管理",
+          "description": "为每个 CPA API Key 在服务端保存名称与备注、绑定指定上游账号（插件启用时通过 scheduler.pick 与 request.intercept_after 双层防护限制可用账号）、按通配符允许或禁止模型，并按 Key 过滤 /v1/models 模型列表，附管理页面。"
+        }
+      }
     }
   ]
 }

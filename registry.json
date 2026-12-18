@@ -4750,6 +4750,24 @@
           "description": "在 CPAMC 插件页面粘贴混合文本，提取 JSON 凭证并预览账号和跳过的记录，再将每条凭证导入为独立的 CPA 认证文件。"
         }
       }
+    },
+    {
+      "id": "gemini-web2api-plus",
+      "name": "Gemini-Web2API Plus",
+      "description": "English-first independent fork of Gemini-Web2API synced to upstream v0.2.3+ (PRs #45/#48) with Chrome 142-158 TLS fingerprint emulation, IPv4 /sorry fallback, least-used routing, embedded MCP Streamable HTTP server (image, GIF, Veo video, Lyria music, deep research, web search), 5h/7d quota UI, proxy probing, and 24h SQLite request analytics.",
+      "author": "rapro-lab",
+      "repository": "https://github.com/rapro-lab/cpa-plugin-gemini-web2api-plus",
+      "logo": "https://raw.githubusercontent.com/rapro-lab/cpa-plugin-gemini-web2api-plus/main/logo.png",
+      "homepage": "https://github.com/rapro-lab/cpa-plugin-gemini-web2api-plus",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Executor",
+        "Scheduler",
+        "Management",
+        "Gemini",
+        "MCP"
+      ]
     }
   ]
 }

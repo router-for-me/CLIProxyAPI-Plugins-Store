@@ -4750,6 +4750,26 @@
           "description": "在 CPAMC 插件页面粘贴混合文本，提取 JSON 凭证并预览账号和跳过的记录，再将每条凭证导入为独立的 CPA 认证文件。"
         }
       }
+    },
+    {
+      "id": "cpa-codex-custom-eval",
+      "name": "降智自定义检测",
+      "author": "oukele",
+      "description": "Compare raw Codex replies across selected accounts with custom prompts and two request modes.",
+      "repository": "https://github.com/oukele/cpa-plugin-codex-custom-eval",
+      "homepage": "https://github.com/oukele/cpa-plugin-codex-custom-eval",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/oukele/cpa-plugin-codex-custom-eval/main/internal/plugin/web/logo.svg",
+      "tags": [
+        "Management",
+        "Codex",
+        "Evaluation"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "用自定义题目对照多个 Codex 账号的原始回复，支持轻量和 Codex 两种请求模式，不保存检测历史。"
+        }
+      }
     }
   ]
 }

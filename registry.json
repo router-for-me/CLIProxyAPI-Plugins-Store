@@ -4794,6 +4794,27 @@
           "description": "为每个 CPA API Key 在服务端保存名称与备注、绑定指定上游账号（插件启用时通过 scheduler.pick 与 request.intercept_after 双层防护限制可用账号）、按通配符允许或禁止模型，并按 Key 过滤 /v1/models 模型列表，附管理页面。"
         }
       }
+    },
+    {
+      "id": "cpa-codex-custom-eval",
+      "name": "CPA Codex Custom Eval",
+      "author": "oukele",
+      "description": "Compare raw Codex replies across selected accounts with custom prompts and two request modes.",
+      "repository": "https://github.com/oukele/cpa-plugin-codex-custom-eval",
+      "homepage": "https://github.com/oukele/cpa-plugin-codex-custom-eval",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/oukele/cpa-plugin-codex-custom-eval/main/internal/plugin/web/logo.svg",
+      "tags": [
+        "Management",
+        "Codex",
+        "Evaluation"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "降智自定义检测",
+          "description": "用自定义题目对照多个 Codex 账号的原始回复，支持轻量和 Codex 两种请求模式，不保存检测历史。"
+        }
+      }
     }
   ]
 }

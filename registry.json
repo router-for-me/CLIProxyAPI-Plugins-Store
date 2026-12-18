@@ -4750,6 +4750,29 @@
           "description": "在 CPAMC 插件页面粘贴混合文本，提取 JSON 凭证并预览账号和跳过的记录，再将每条凭证导入为独立的 CPA 认证文件。"
         }
       }
+    },
+    {
+      "id": "omc-free-tier",
+      "name": "OMC Free Tier",
+      "description": "Multi-provider free-tier AI plugin for CLIProxyAPI: WorkBuddy and WorkBuddy AI OAuth, MiniMax Code China/Global OAuth, Google AI Studio local-browser OAuth, SenseNova free public-beta API keys, ModelScope API-Inference, and OpenCode Zen free models, with model discovery, OpenAI-compatible chat execution, normalized quota, optional WorkBuddy server-side automation, and a management console.",
+      "author": "leoTang1019",
+      "version": "0.12.0",
+      "repository": "https://github.com/leoTang1019/omc-free-tier",
+      "logo": "https://raw.githubusercontent.com/leoTang1019/omc-free-tier/main/assets/logo.png",
+      "homepage": "https://github.com/leoTang1019/omc-free-tier",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Quota",
+        "Management",
+        "Free"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "面向 CLIProxyAPI 的多厂商免费层 AI 插件：集成 WorkBuddy 与 WorkBuddy AI OAuth、MiniMax Code 中国版/国际版 OAuth、Google AI Studio 本机浏览器 OAuth、SenseNova 公测免费 API、ModelScope API-Inference 和 OpenCode Zen 免费模型，提供模型发现、OpenAI 兼容对话执行、标准化配额、可选 WorkBuddy 服务端自动化以及图形化管理控制台。"
+        }
+      }
     }
   ]
 }

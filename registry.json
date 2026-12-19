@@ -4815,6 +4815,20 @@
           "description": "用自定义题目对照多个 Codex 账号的原始回复，支持轻量和 Codex 两种请求模式，不保存检测历史。"
         }
       }
+    },
+    {
+      "id": "quota-guard",
+      "name": "CPA Quota Guard",
+      "description": "Temporarily excludes low-quota accounts across providers without disabling them or replacing CPA's account selection. Set thresholds per provider, account, and quota window. Accounts return on schedule or when fresh readings confirm recovery.",
+      "author": "juyeong",
+      "repository": "https://github.com/juyeong/cpa-quota-guard",
+      "homepage": "https://github.com/juyeong/cpa-quota-guard",
+      "license": "MIT",
+      "tags": [
+        "Quota",
+        "Routing",
+        "Management"
+      ]
     }
   ]
 }

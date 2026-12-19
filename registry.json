@@ -3851,7 +3851,13 @@
       "logo": "https://raw.githubusercontent.com/RzMY/MistralBridge/main/logo.png",
       "homepage": "https://github.com/RzMY/MistralBridge",
       "license": "MIT",
-      "tags": ["Provider", "Mistral", "Management", "Usage", "Logs"],
+      "tags": [
+        "Provider",
+        "Mistral",
+        "Management",
+        "Usage",
+        "Logs"
+      ],
       "locales": {
         "zh-CN": {
           "description": "简洁、美观、易用的 Mistral 接入面板，将 Mistral API 接入 CLIProxyAPI，提供 OpenAI 兼容的 Chat Completions，支持凭证管理、模型映射与请求日志。"
@@ -3889,7 +3895,12 @@
       "repository": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "homepage": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "license": "MIT",
-      "tags": ["Auth", "Tailscale", "Network", "Identity"],
+      "tags": [
+        "Auth",
+        "Tailscale",
+        "Network",
+        "Identity"
+      ],
       "locales": {
         "zh-CN": {
           "description": "通过 Tailscale 身份认证 CPA 客户端：tailnet 设备按登录身份映射到 API 主体，无需 API key；支持主机 tailscaled、内嵌 tsnet 节点（适用于 Docker）或 Tailscale Serve 身份头。"
@@ -4005,7 +4016,11 @@
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
-      "tags": ["Provider", "Auth", "Quota"],
+      "tags": [
+        "Provider",
+        "Auth",
+        "Quota"
+      ],
       "locales": {
         "zh-CN": {
           "description": "将千问办公（QwenWork）接入 CLIProxyAPI：OAuth 设备码登录、14 个模型、流式与工具调用、图片输入和额度查询，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
@@ -4813,6 +4828,29 @@
         "zh-CN": {
           "name": "降智自定义检测",
           "description": "用自定义题目对照多个 Codex 账号的原始回复，支持轻量和 Codex 两种请求模式，不保存检测历史。"
+        }
+      }
+    },
+    {
+      "id": "cpa-kaname",
+      "name": "CPA Kaname",
+      "description": "Token management, weekly USD quota tiers, RPM rate limits, model/account scopes, alias routing, 5-minute usage analytics, standalone personal usage lookup, legacy cpa-key-policy import, and multi-language console UI for CLIProxyAPI.",
+      "author": "noroot777",
+      "repository": "https://github.com/noroot777/cpa-kaname",
+      "logo": "https://raw.githubusercontent.com/noroot777/cpa-kaname/main/logo.svg",
+      "homepage": "https://github.com/noroot777/cpa-kaname",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Quota",
+        "Billing",
+        "Access",
+        "Routing"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "CPA Kaname 令牌与额度管理",
+          "description": "面向 CLIProxyAPI 的令牌与计费管理插件：支持按周美元额度倍率、RPM 限流、模型与上游账号权限控制、别名路由、5 分钟粒度用量统计、独立个人用量查询页、一键导入旧版 cpa-key-policy 配置，以及与 CPA 面板同步的多语言界面。"
         }
       }
     }

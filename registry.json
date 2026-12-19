@@ -4815,6 +4815,29 @@
           "description": "用自定义题目对照多个 Codex 账号的原始回复，支持轻量和 Codex 两种请求模式，不保存检测历史。"
         }
       }
+    },
+    {
+      "id": "gemini-web2api-plus",
+      "name": "Gemini-Web2API Plus",
+      "description": "English-first independent fork of Gemini-Web2API synced to upstream v0.2.3+ (PRs #45/#48) with Chrome 142-158 TLS fingerprint emulation, IPv4 /sorry fallback, least-used routing, embedded MCP Streamable HTTP server (image, GIF, Veo video, Lyria music, deep research, web search), 5h/7d quota UI, proxy probing, and 24h SQLite request analytics.",
+      "author": "rapro-lab",
+      "repository": "https://github.com/rapro-lab/cpa-plugin-gemini-web2api-plus",
+      "logo": "https://raw.githubusercontent.com/rapro-lab/cpa-plugin-gemini-web2api-plus/main/logo.png",
+      "homepage": "https://github.com/rapro-lab/cpa-plugin-gemini-web2api-plus",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Executor",
+        "Scheduler",
+        "Management",
+        "Gemini",
+        "MCP"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "Gemini-Web2API 的英文优先独立分支，同步至上游 v0.2.3+（PR #45/#48），支持 Chrome 142-158 TLS 指纹模拟、IPv4 /sorry 回退、least-used 路由、嵌入式 MCP Streamable HTTP 服务器（图像、GIF、Veo 视频、Lyria 音乐、深度研究、网页搜索）、5 小时/7 天配额界面、代理探测和 24 小时 SQLite 请求分析。"
+        }
+      }
     }
   ]
 }

@@ -4857,6 +4857,31 @@
           "description": "暂时将低配额账号移出轮换，而不禁用账号，也不取代 CPA 自身的账号选择。可按提供商、账号和配额窗口设置阈值，账号会按计划自动回归，或在配额检查确认恢复后提前回归。"
         }
       }
+    },
+    {
+      "id": "cpa-minimax-oauth",
+      "name": "MiniMax OAuth",
+      "description": "Use M4, DeepSeek Flash and other models through MiniMax Code OAuth. Track 5-hour and weekly quotas for M Plan and Token Plan, and check your credit balance. Credentials refresh automatically. Daily check-in is enabled by default and can be turned off.",
+      "author": "enihsyou",
+      "repository": "https://github.com/enihsyou/cpa-minimax-oauth",
+      "logo": "https://raw.githubusercontent.com/enihsyou/cpa-minimax-oauth/main/assets/minimax.png",
+      "homepage": "https://github.com/enihsyou/cpa-minimax-oauth",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "MiniMax Code",
+        "Anthropic",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过 MiniMax Code OAuth 使用 M4、DeepSeek Flash 等模型。查看 M Plan / Token Plan 的 5 小时额度、周额度和积分余额。支持自动刷新凭证。每日签到默认开启，可按需关闭。"
+        },
+        "zh-Hant": {
+          "description": "透過 MiniMax Code OAuth 使用 M4、DeepSeek Flash 等模型。查看 M Plan / Token Plan 的 5 小時額度、每週額度和積分餘額。支援自動更新憑證。每日簽到預設開啟，可視需要關閉。"
+        }
+      }
     }
   ]
 }

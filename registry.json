@@ -3851,13 +3851,7 @@
       "logo": "https://raw.githubusercontent.com/RzMY/MistralBridge/main/logo.png",
       "homepage": "https://github.com/RzMY/MistralBridge",
       "license": "MIT",
-      "tags": [
-        "Provider",
-        "Mistral",
-        "Management",
-        "Usage",
-        "Logs"
-      ],
+      "tags": ["Provider", "Mistral", "Management", "Usage", "Logs"],
       "locales": {
         "zh-CN": {
           "description": "简洁、美观、易用的 Mistral 接入面板，将 Mistral API 接入 CLIProxyAPI，提供 OpenAI 兼容的 Chat Completions，支持凭证管理、模型映射与请求日志。"
@@ -3895,12 +3889,7 @@
       "repository": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "homepage": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "license": "MIT",
-      "tags": [
-        "Auth",
-        "Tailscale",
-        "Network",
-        "Identity"
-      ],
+      "tags": ["Auth", "Tailscale", "Network", "Identity"],
       "locales": {
         "zh-CN": {
           "description": "通过 Tailscale 身份认证 CPA 客户端：tailnet 设备按登录身份映射到 API 主体，无需 API key；支持主机 tailscaled、内嵌 tsnet 节点（适用于 Docker）或 Tailscale Serve 身份头。"
@@ -4016,11 +4005,7 @@
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
-      "tags": [
-        "Provider",
-        "Auth",
-        "Quota"
-      ],
+      "tags": ["Provider", "Auth", "Quota"],
       "locales": {
         "zh-CN": {
           "description": "将千问办公（QwenWork）接入 CLIProxyAPI：OAuth 设备码登录、14 个模型、流式与工具调用、图片输入和额度查询，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"

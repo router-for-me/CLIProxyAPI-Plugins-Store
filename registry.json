@@ -4857,6 +4857,20 @@
           "description": "暂时将低配额账号移出轮换，而不禁用账号，也不取代 CPA 自身的账号选择。可按提供商、账号和配额窗口设置阈值，账号会按计划自动回归，或在配额检查确认恢复后提前回归。"
         }
       }
+    },
+    {
+      "id": "pool-quota-view",
+      "name": "Pool Quota View",
+      "description": "Lets each pool API key view Claude quota for only the accounts bound to that key.",
+      "author": "parsa735",
+      "repository": "https://github.com/parsa735/pool-quota-view",
+      "homepage": "https://github.com/parsa735/pool-quota-view",
+      "license": "MIT",
+      "tags": [
+        "quota",
+        "claude",
+        "ui"
+      ]
     }
   ]
 }

@@ -4137,8 +4137,8 @@
     {
       "id": "request-viewer",
       "name": "Request Viewer",
-      "version": "1.2.4",
-      "description": "Real-time AI conversation log viewer with Markdown rendering, manual-prompt task card grouping, inline safety check folding, 5h/7d quota estimation, WebSocket live push, and en/zh-TW/zh-CN i18n.",
+      "version": "1.2.12",
+      "description": "Real-time AI conversation log viewer with mobile RWD, Markdown rendering, manual-prompt task card grouping, inline safety check folding, 5h/7d quota estimation, WebSocket live push, and en/zh-TW/zh-CN i18n.",
       "author": "sfhsu",
       "repository": "https://github.com/sfhsu/cpa_request_viewer",
       "homepage": "https://github.com/sfhsu/cpa_request_viewer",
@@ -4154,11 +4154,11 @@
       "locales": {
         "zh-CN": {
           "name": "对话记录查看器",
-          "description": "实时 AI 对话日志查看器，支持 Markdown 渲染、按手动提问合并自动工具步骤卡片、安全审查内联折叠、5小时/7天配额估算、WebSocket 实时推送与多语言界面（en / zh-TW / zh-CN）。"
+          "description": "实时 AI 对话日志查看器，支持移动端 RWD 响应式排版、Markdown 渲染、按手动提问合并自动工具步骤卡片、安全审查内联折叠、5小时/7天配额估算、WebSocket 实时推送与多语言界面（en / zh-TW / zh-CN）。"
         },
         "zh-TW": {
           "name": "對話紀錄檢視器",
-          "description": "即時 AI 對話日誌檢視器，支援 Markdown 渲染、依手動提問合併自動工具步驟卡片、安全審查內嵌收折、5小時/7天額度推估、WebSocket 即時推送與多語系介面（en / zh-TW / zh-CN）。"
+          "description": "即時 AI 對話日誌檢視器，支援手機 RWD 響應式排版、Markdown 渲染、依手動提問合併自動工具步驟卡片、安全審查內嵌收折、5小時/7天額度推估、WebSocket 即時推送與多語系介面（en / zh-TW / zh-CN）。"
         }
       }
     },

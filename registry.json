@@ -4614,6 +4614,7 @@
       "description": "Replaces secrets in model API requests, such as API keys, tokens, private keys, and passwords in URLs, with stable placeholders before the request leaves CLIProxyAPI. Puts the real values back in answers and tool calls, and blocks a request that it cannot check. Needs CLIProxyAPI v8.1.27 or later.",
       "author": "OnCloud125252",
       "repository": "https://github.com/OnCloud125252/cpa-secretguard",
+      "logo": "https://raw.githubusercontent.com/OnCloud125252/cpa-secretguard/main/docs/images/icon/icon-small.svg",
       "homepage": "https://github.com/OnCloud125252/cpa-secretguard",
       "license": "AGPL-3.0-only",
       "tags": [

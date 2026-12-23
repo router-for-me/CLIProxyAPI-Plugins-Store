@@ -4940,6 +4940,27 @@
           "description": "限制單一 CLIProxyAPI 執行個體同時處理的 Codex WebSocket 與 HTTP 請求。支援先進先出佇列、等候逾時、429 限流和 CPAMP 即時監控。"
         }
       }
+    },
+    {
+      "id": "fireworks-nexus-cpa",
+      "name": "Fireworks Nexus",
+      "description": "Fireworks Nexus subscription provider for CLIProxyAPI and CPA Manager Plus. Supports multi-key pooling with two-way credential reconciliation, native OpenAI/Claude/Responses forwarding, paginated serverless model discovery (including auto, flex/fast/ultrafast lanes, and optional :priority suffix), native quota reporting, and a built-in bilingual settings page.",
+      "author": "nix18",
+      "repository": "https://github.com/nix18/fireworks-nexus-cpa",
+      "logo": "https://raw.githubusercontent.com/nix18/fireworks-nexus-cpa/main/logo.svg",
+      "homepage": "https://github.com/nix18/fireworks-nexus-cpa",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Fireworks",
+        "Quota",
+        "Management"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "面向 CLIProxyAPI 与 CPA Manager Plus 的 Fireworks Nexus 订阅 Provider 插件。支持多 Key 池与双向凭证同步、OpenAI/Claude/Responses 三协议原生转发、动态模型发现（含 auto、flex/fast/ultrafast 路由与可选 :priority 后缀）、原生额度查询以及内置中英文设置页。"
+        }
+      }
     }
   ]
 }

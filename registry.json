@@ -4962,6 +4962,28 @@
           "description": "零空转、纯 429 事件驱动的 Antigravity 额度守卫插件：平时空闲零轮询，仅在触发 429 时单次确认 Gemini 5 小时与周限额是否耗尽并自动禁用账号，重置时间到达后本地零请求自动重新启用，严格隔离手动禁用账号，并可选开启活跃流量低频懒探测。"
         }
       }
+    },
+    {
+      "id": "reset-saver",
+      "name": "Reset Saver",
+      "description": "Uses your banked usage resets shortly before they expire, so none is lost because you forgot, and retries if that fails. Covers Codex, Claude and GLM Coding Plan reset cards, and Antigravity as soon as Google offers banked resets. Time and retries are configurable.",
+      "author": "tyou0",
+      "repository": "https://github.com/tyou0/cpa-reset-saver",
+      "homepage": "https://github.com/tyou0/cpa-reset-saver",
+      "license": "Apache-2.0",
+      "tags": [
+        "Codex",
+        "Claude",
+        "Antigravity",
+        "GLM",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "重置额度守护",
+          "description": "在已存的限额重置到期前自动使用，避免因忘记而浪费，失败时自动重试。支持 Codex、Claude 与 GLM Coding Plan 重置卡，Google 推出后也支持 Antigravity。提前时间与重试次数可配置。"
+        }
+      }
     }
   ]
 }

@@ -4760,7 +4760,7 @@
       "name": "OMC Free Tier",
       "description": "Multi-provider free-tier AI plugin for CLIProxyAPI: WorkBuddy and WorkBuddy AI OAuth, MiniMax Code China/Global OAuth, Google AI Studio local-browser OAuth, SenseNova free public-beta API keys, ModelScope API-Inference, and OpenCode Zen free models, with model discovery, OpenAI-compatible chat execution, normalized quota, optional WorkBuddy server-side automation, and a management console.",
       "author": "leoTang1019",
-      "version": "0.16.0",
+      "version": "0.17.0",
       "repository": "https://github.com/leoTang1019/omc-free-tier",
       "logo": "https://raw.githubusercontent.com/leoTang1019/omc-free-tier/main/assets/logo.png",
       "homepage": "https://github.com/leoTang1019/omc-free-tier",

@@ -4940,6 +4940,28 @@
           "description": "限制單一 CLIProxyAPI 執行個體同時處理的 Codex WebSocket 與 HTTP 請求。支援先進先出佇列、等候逾時、429 限流和 CPAMP 即時監控。"
         }
       }
+    },
+    {
+      "id": "volcengine-ark-plan-cpa",
+      "name": "Volcengine Ark Plan",
+      "description": "Volcengine Ark Agent Plan provider for CLIProxyAPI and CPA Manager Plus. Supports Volcengine SSO OAuth2 device login with automatic STS refresh and API key provisioning, manual ark-... key pooling with optional read-only AK/SK, native OpenAI/Claude/Responses forwarding strictly on /api/plan (rejecting pay-as-you-go /api/v3), dynamic model discovery, 5h/weekly/monthly AFP quota reporting, automatic prompt_cache_key affinity, and a bilingual settings page.",
+      "author": "nix18",
+      "repository": "https://github.com/nix18/volcengine-ark-plan-cpa",
+      "logo": "https://raw.githubusercontent.com/nix18/volcengine-ark-plan-cpa/main/logo.svg",
+      "homepage": "https://github.com/nix18/volcengine-ark-plan-cpa",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Volcengine",
+        "Quota",
+        "Management"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "面向 CLIProxyAPI 与 CPA Manager Plus 的火山方舟 Agent Plan Provider 插件。支持火山 SSO OAuth2 设备授权登录、自动续期 STS 与拉取专属 API Key，兼容手动 ark-... Key 与可选只读 AK/SK；严格走 /api/plan 三协议原生转发（拒绝按量计费 /api/v3），支持动态模型发现、5h/周/月 AFP 额度查询、prompt_cache_key 自动补填及内置中英文设置页。"
+        }
+      }
     }
   ]
 }

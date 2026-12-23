@@ -5005,6 +5005,38 @@
           "description": "面向 CLIProxyAPI 与 CPA Manager Plus 的 Fireworks Nexus 订阅 Provider 插件。支持多 Key 池与双向凭证同步、OpenAI/Claude/Responses 三协议原生转发、动态模型发现（含 auto、flex/fast/ultrafast 路由与可选 :priority 后缀）、原生额度查询以及内置中英文设置页。"
         }
       }
+    },
+    {
+      "id": "manager-key-pro",
+      "name": "Manager Key Pro · Sell API access",
+      "description": "Sell API access from your own CLIProxyAPI. Customers sign up, buy a plan and get a key by themselves; you set quotas and prices and see what every request cost. Includes a customer portal, an admin page, wallets and orders, referral rewards, Telegram sign-in, account caps, public price lists kept up to date, and Embeddings, Rerank, Gemini Live and Decision APIs on the same key. English and Vietnamese. Linux, macOS and Windows.",
+      "author": "Nguyen Thanh Ha",
+      "repository": "https://github.com/nguyenha935/manager-key-pro",
+      "homepage": "https://github.com/nguyenha935/manager-key-pro",
+      "logo": "https://raw.githubusercontent.com/nguyenha935/manager-key-pro/main/internal/brand/assets/logo-512.png",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Billing",
+        "API Key",
+        "Quota",
+        "Dashboard",
+        "Embeddings"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "Manager Key Pro · API 售卖与计费",
+          "description": "用自己的 CLIProxyAPI 对外出售 API：客户自助注册、购买套餐并立即获得密钥；你设置额度与价格，并查看每次请求的费用。包含客户门户、管理页面、钱包与订单、推荐奖励、Telegram 登录、账号用量上限、自动更新的价格表，以及使用同一密钥的 Embeddings、Rerank、Gemini Live 和 Decision API。界面支持英语和越南语，可运行于 Linux、macOS 和 Windows。"
+        },
+        "zh-TW": {
+          "name": "Manager Key Pro · API 販售與計費",
+          "description": "用自己的 CLIProxyAPI 對外販售 API：客戶自助註冊、購買方案並立即取得金鑰；你設定額度與價格，並查看每次請求的費用。包含客戶入口網站、管理頁面、錢包與訂單、推薦獎勵、Telegram 登入、帳號用量上限、自動更新的價格表，以及使用同一把金鑰的 Embeddings、Rerank、Gemini Live 與 Decision API。介面支援英文與越南文，可在 Linux、macOS 與 Windows 上執行。"
+        },
+        "vi": {
+          "name": "Manager Key Pro · Bán API từ CPA của bạn",
+          "description": "Bán quyền dùng API từ chính CLIProxyAPI của bạn. Khách tự đăng ký, mua gói và nhận key; bạn đặt hạn mức, giá bán và xem từng request tốn bao nhiêu. Có trang cho khách, trang quản trị, ví và đơn hàng, thưởng giới thiệu, đăng nhập Telegram, trần cho từng tài khoản, bảng giá tự cập nhật, cùng Embeddings, Rerank, Gemini Live và Decision trên cùng một key. Giao diện tiếng Anh và tiếng Việt. Chạy trên Linux, macOS và Windows."
+        }
+      }
     }
   ]
 }

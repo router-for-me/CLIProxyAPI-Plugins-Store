@@ -5041,7 +5041,7 @@
     {
       "id": "cpa-quota-hub",
       "name": "CPA Quota Hub",
-      "description": "Exports sanitized, normalized multi-channel quota summaries (Codex, Antigravity, OpenCode Go, Claude, Gemini CLI, Kimi, and dynamic CPA QuotaProvider plugins) through dual-mode authenticated APIs (Management Key and independent read-only Bearer tokens) for dashboards and multi-instance CPA aggregation.",
+      "description": "Exports sanitized, normalized multi-channel quota summaries (Codex, Antigravity, OpenCode Go, Claude, Gemini CLI, Kimi, and dynamic CPA QuotaProvider plugins) via Management-authenticated APIs with configurable caching, optional secondary X-Quota-Token guard, and a static overview panel.",
       "author": "daizhonggeng",
       "repository": "https://github.com/daizhonggeng/cpa-quota-hub",
       "homepage": "https://github.com/daizhonggeng/cpa-quota-hub",
@@ -5055,7 +5055,7 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "通过双模式鉴权接口（CPA 管理密钥 + 独立只读 Bearer Token）导出脱敏、标准化的多渠道配额汇总数据（支持 Codex、Antigravity、OpenCode Go、Claude、Gemini CLI、Kimi 及动态桥接其他 CPA QuotaProvider 插件），适用于外部看板与多节点 CPA 额度聚合。"
+          "description": "通过 CPA 管理鉴权接口导出脱敏、标准化的多渠道配额汇总数据（支持 Codex、Antigravity、OpenCode Go、Claude、Gemini CLI、Kimi 及动态桥接其他 CPA QuotaProvider 插件），内置可配置缓存、可选二次 X-Quota-Token 校验与静态可视化面板，适用于外部看板与多节点 CPA 额度聚合。"
         }
       }
     }

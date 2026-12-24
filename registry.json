@@ -5101,6 +5101,27 @@
           "description": "将千问办公（QwenWork）接入 CLIProxyAPI：支持 OAuth 设备码登录、本机客户端登录态导入、按账号动态发现模型、流式与工具调用、图片输入、额度查询和企业共享额度池展示，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
         }
       }
+    },
+    {
+      "id": "muse2api",
+      "name": "Muse2API",
+      "description": "Bridge plugin connecting a muse2api sidecar to CLIProxyAPI for Muse Spark chat/responses/messages (reasoning stream, thread cache, multimodal attachments, tool calling, structured output, MCP proxy) and Muse Image generation/editing.",
+      "author": "tuandinh0801",
+      "repository": "https://github.com/tuandinh0801/cpa-plugin-muse2api",
+      "homepage": "https://github.com/tuandinh0801/cpa-plugin-muse2api",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Muse",
+        "Multimodal",
+        "Image",
+        "MCP"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "将 muse2api 边车服务接入 CLIProxyAPI 的桥接插件，支持 Muse Spark 对话/Responses/Messages（思维链流、会话缓存、多模态附件、工具调用、结构化输出、MCP 代理）以及 Muse Image 图像生成与编辑。"
+        }
+      }
     }
   ]
 }

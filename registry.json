@@ -5009,7 +5009,7 @@
     {
       "id": "manager-key-pro",
       "name": "Manager Key Pro · Sell API access",
-      "description": "Sell API access from your own CLIProxyAPI. Customers sign up, buy a plan and get a key by themselves; you set quotas and prices and see what every request cost. Includes a customer portal, an admin page, wallets and orders, referral rewards, Telegram sign-in, account caps, public price lists kept up to date, and Embeddings, Rerank, Gemini Live and Decision APIs on the same key. English and Vietnamese. Linux, macOS and Windows.",
+      "description": "Sell API access from your own CLIProxyAPI. Customers sign up, buy a plan and get a key by themselves; you set quotas and prices and see what every request cost. Includes a customer portal, an admin page, wallets and orders, referral rewards, Telegram sign-in, account caps, public price lists kept up to date, and Embeddings, Rerank, Gemini Live and Decision APIs on the same key. English, Vietnamese and Chinese, following the language set in CPA. Linux, macOS and Windows.",
       "author": "Nguyen Thanh Ha",
       "repository": "https://github.com/nguyenha935/manager-key-pro",
       "homepage": "https://github.com/nguyenha935/manager-key-pro",
@@ -5026,15 +5026,15 @@
       "locales": {
         "zh-CN": {
           "name": "Manager Key Pro · API 售卖与计费",
-          "description": "用自己的 CLIProxyAPI 对外出售 API：客户自助注册、购买套餐并立即获得密钥；你设置额度与价格，并查看每次请求的费用。包含客户门户、管理页面、钱包与订单、推荐奖励、Telegram 登录、账号用量上限、自动更新的价格表，以及使用同一密钥的 Embeddings、Rerank、Gemini Live 和 Decision API。界面支持英语和越南语，可运行于 Linux、macOS 和 Windows。"
+          "description": "用自己的 CLIProxyAPI 对外出售 API：客户自助注册、购买套餐并立即获得密钥；你设置额度与价格，并查看每次请求的费用。包含客户门户、管理页面、钱包与订单、推荐奖励、Telegram 登录、账号用量上限、自动更新的价格表，以及使用同一密钥的 Embeddings、Rerank、Gemini Live 和 Decision API。界面支持简体中文、繁体中文、英语和越南语，并跟随 CPA 中选择的语言，可运行于 Linux、macOS 和 Windows。"
         },
         "zh-TW": {
           "name": "Manager Key Pro · API 販售與計費",
-          "description": "用自己的 CLIProxyAPI 對外販售 API：客戶自助註冊、購買方案並立即取得金鑰；你設定額度與價格，並查看每次請求的費用。包含客戶入口網站、管理頁面、錢包與訂單、推薦獎勵、Telegram 登入、帳號用量上限、自動更新的價格表，以及使用同一把金鑰的 Embeddings、Rerank、Gemini Live 與 Decision API。介面支援英文與越南文，可在 Linux、macOS 與 Windows 上執行。"
+          "description": "用自己的 CLIProxyAPI 對外販售 API：客戶自助註冊、購買方案並立即取得金鑰；你設定額度與價格，並查看每次請求的費用。包含客戶入口網站、管理頁面、錢包與訂單、推薦獎勵、Telegram 登入、帳號用量上限、自動更新的價格表，以及使用同一把金鑰的 Embeddings、Rerank、Gemini Live 與 Decision API。介面支援繁體中文、簡體中文、英文與越南文，並跟隨 CPA 中選擇的語言，可在 Linux、macOS 與 Windows 上執行。"
         },
         "vi": {
           "name": "Manager Key Pro · Bán API từ CPA của bạn",
-          "description": "Bán quyền dùng API từ chính CLIProxyAPI của bạn. Khách tự đăng ký, mua gói và nhận key; bạn đặt hạn mức, giá bán và xem từng request tốn bao nhiêu. Có trang cho khách, trang quản trị, ví và đơn hàng, thưởng giới thiệu, đăng nhập Telegram, trần cho từng tài khoản, bảng giá tự cập nhật, cùng Embeddings, Rerank, Gemini Live và Decision trên cùng một key. Giao diện tiếng Anh và tiếng Việt. Chạy trên Linux, macOS và Windows."
+          "description": "Bán quyền dùng API từ chính CLIProxyAPI của bạn. Khách tự đăng ký, mua gói và nhận key; bạn đặt hạn mức, giá bán và xem từng request tốn bao nhiêu. Có trang cho khách, trang quản trị, ví và đơn hàng, thưởng giới thiệu, đăng nhập Telegram, trần cho từng tài khoản, bảng giá tự cập nhật, cùng Embeddings, Rerank, Gemini Live và Decision trên cùng một key. Giao diện tiếng Việt, tiếng Anh và tiếng Trung, theo ngôn ngữ đang chọn trong CPA. Chạy trên Linux, macOS và Windows."
         }
       }
     }

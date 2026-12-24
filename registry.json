@@ -5059,6 +5059,27 @@
           "description": "面向 CLIProxyAPI 与 CPA Manager Plus 的火山方舟 Agent Plan Provider 插件。支持火山 SSO OAuth2 设备授权登录、自动续期 STS 与拉取专属 API Key，兼容手动 ark-... Key 与可选只读 AK/SK；严格走 /api/plan 三协议原生转发（拒绝按量计费 /api/v3），支持动态模型发现、5h/周/月 AFP 额度查询、prompt_cache_key 自动补填及内置中英文设置页。"
         }
       }
+    },
+    {
+      "id": "cpa-quota-hub",
+      "name": "CPA Quota Hub",
+      "description": "Exports sanitized, normalized multi-channel quota summaries (Codex, Antigravity, OpenCode Go, Claude, Gemini CLI, Kimi, and dynamic CPA QuotaProvider plugins) via Management-authenticated APIs with configurable caching, optional secondary X-Quota-Token guard, and a static overview panel.",
+      "author": "daizhonggeng",
+      "repository": "https://github.com/daizhonggeng/cpa-quota-hub",
+      "homepage": "https://github.com/daizhonggeng/cpa-quota-hub",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Quota",
+        "API",
+        "Monitoring",
+        "OpenCode"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过 CPA 管理鉴权接口导出脱敏、标准化的多渠道配额汇总数据（支持 Codex、Antigravity、OpenCode Go、Claude、Gemini CLI、Kimi 及动态桥接其他 CPA QuotaProvider 插件），内置可配置缓存、可选二次 X-Quota-Token 校验与静态可视化面板，适用于外部看板与多节点 CPA 额度聚合。"
+        }
+      }
     }
   ]
 }

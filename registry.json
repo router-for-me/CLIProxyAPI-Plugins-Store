@@ -5037,6 +5037,27 @@
           "description": "Bán quyền dùng API từ chính CLIProxyAPI của bạn. Khách tự đăng ký, mua gói và nhận key; bạn đặt hạn mức, giá bán và xem từng request tốn bao nhiêu. Có trang cho khách, trang quản trị, ví và đơn hàng, thưởng giới thiệu, đăng nhập Telegram, trần cho từng tài khoản, bảng giá tự cập nhật, cùng Embeddings, Rerank, Gemini Live và Decision trên cùng một key. Giao diện tiếng Anh và tiếng Việt. Chạy trên Linux, macOS và Windows."
         }
       }
+    },
+    {
+      "id": "cpa-qwenwork",
+      "name": "CPA QwenWork",
+      "description": "Native QwenWork provider for CLIProxyAPI with OAuth device login, local client-session import, dynamic model discovery, streaming tools and images, quota lookup, and enterprise shared-quota support. Ships macOS, Linux and Windows builds (amd64 and arm64).",
+      "author": "MrLiuGangQiang",
+      "version": "0.2.0",
+      "repository": "https://github.com/MrLiuGangQiang/cpa-qwenwork-plugin",
+      "logo": "https://raw.githubusercontent.com/MrLiuGangQiang/cpa-qwenwork-plugin/main/assets/icon.png",
+      "homepage": "https://github.com/MrLiuGangQiang/cpa-qwenwork-plugin",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Auth",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "将千问办公（QwenWork）接入 CLIProxyAPI：支持 OAuth 设备码登录、本机客户端登录态导入、按账号动态发现模型、流式与工具调用、图片输入、额度查询和企业共享额度池展示，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
+        }
+      }
     }
   ]
 }

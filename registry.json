@@ -3851,7 +3851,13 @@
       "logo": "https://raw.githubusercontent.com/RzMY/MistralBridge/main/logo.png",
       "homepage": "https://github.com/RzMY/MistralBridge",
       "license": "MIT",
-      "tags": ["Provider", "Mistral", "Management", "Usage", "Logs"],
+      "tags": [
+        "Provider",
+        "Mistral",
+        "Management",
+        "Usage",
+        "Logs"
+      ],
       "locales": {
         "zh-CN": {
           "description": "简洁、美观、易用的 Mistral 接入面板，将 Mistral API 接入 CLIProxyAPI，提供 OpenAI 兼容的 Chat Completions，支持凭证管理、模型映射与请求日志。"
@@ -3889,7 +3895,12 @@
       "repository": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "homepage": "https://github.com/1fc0nfig/cliproxy-tailscale",
       "license": "MIT",
-      "tags": ["Auth", "Tailscale", "Network", "Identity"],
+      "tags": [
+        "Auth",
+        "Tailscale",
+        "Network",
+        "Identity"
+      ],
       "locales": {
         "zh-CN": {
           "description": "通过 Tailscale 身份认证 CPA 客户端：tailnet 设备按登录身份映射到 API 主体，无需 API key；支持主机 tailscaled、内嵌 tsnet 节点（适用于 Docker）或 Tailscale Serve 身份头。"
@@ -4005,7 +4016,11 @@
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
-      "tags": ["Provider", "Auth", "Quota"],
+      "tags": [
+        "Provider",
+        "Auth",
+        "Quota"
+      ],
       "locales": {
         "zh-CN": {
           "description": "将千问办公（QwenWork）接入 CLIProxyAPI：OAuth 设备码登录、14 个模型、流式与工具调用、图片输入和额度查询，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
@@ -5035,6 +5050,27 @@
         "vi": {
           "name": "Manager Key Pro · Bán API từ CPA của bạn",
           "description": "Bán quyền dùng API từ chính CLIProxyAPI của bạn. Khách tự đăng ký, mua gói và nhận key; bạn đặt hạn mức, giá bán và xem từng request tốn bao nhiêu. Có trang cho khách, trang quản trị, ví và đơn hàng, thưởng giới thiệu, đăng nhập Telegram, trần cho từng tài khoản, bảng giá tự cập nhật, cùng Embeddings, Rerank, Gemini Live và Decision trên cùng một key. Giao diện tiếng Anh và tiếng Việt. Chạy trên Linux, macOS và Windows."
+        }
+      }
+    },
+    {
+      "id": "muse2api",
+      "name": "Muse2API",
+      "description": "Bridge plugin connecting a muse2api sidecar to CLIProxyAPI for Muse Spark chat/responses/messages (reasoning stream, thread cache, multimodal attachments, tool calling, structured output, MCP proxy) and Muse Image generation/editing.",
+      "author": "tuandinh0801",
+      "repository": "https://github.com/tuandinh0801/cpa-plugin-muse2api",
+      "homepage": "https://github.com/tuandinh0801/cpa-plugin-muse2api",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Muse",
+        "Multimodal",
+        "Image",
+        "MCP"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "将 muse2api 边车服务接入 CLIProxyAPI 的桥接插件，支持 Muse Spark 对话/Responses/Messages（思维链流、会话缓存、多模态附件、工具调用、结构化输出、MCP 代理）以及 Muse Image 图像生成与编辑。"
         }
       }
     }

@@ -5037,6 +5037,27 @@
           "description": "Bán quyền dùng API từ chính CLIProxyAPI của bạn. Khách tự đăng ký, mua gói và nhận key; bạn đặt hạn mức, giá bán và xem từng request tốn bao nhiêu. Có trang cho khách, trang quản trị, ví và đơn hàng, thưởng giới thiệu, đăng nhập Telegram, trần cho từng tài khoản, bảng giá tự cập nhật, cùng Embeddings, Rerank, Gemini Live và Decision trên cùng một key. Giao diện tiếng Anh và tiếng Việt. Chạy trên Linux, macOS và Windows."
         }
       }
+    },
+    {
+      "id": "cpa-quota-hub",
+      "name": "CPA Quota Hub",
+      "description": "Exports sanitized, normalized multi-channel quota summaries (Codex, Antigravity, OpenCode Go, Claude, Gemini CLI, Kimi, and dynamic CPA QuotaProvider plugins) through dual-mode authenticated APIs (Management Key and independent read-only Bearer tokens) for dashboards and multi-instance CPA aggregation.",
+      "author": "daizhonggeng",
+      "repository": "https://github.com/daizhonggeng/cpa-quota-hub",
+      "homepage": "https://github.com/daizhonggeng/cpa-quota-hub",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Quota",
+        "API",
+        "Monitoring",
+        "OpenCode"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过双模式鉴权接口（CPA 管理密钥 + 独立只读 Bearer Token）导出脱敏、标准化的多渠道配额汇总数据（支持 Codex、Antigravity、OpenCode Go、Claude、Gemini CLI、Kimi 及动态桥接其他 CPA QuotaProvider 插件），适用于外部看板与多节点 CPA 额度聚合。"
+        }
+      }
     }
   ]
 }

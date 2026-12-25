@@ -5142,6 +5142,26 @@
           "description": "把 Claude Code 请求中的主机名、网段、地址、路径、人名、客户名和密钥替换为形状相同的稳定假名，并在回答、工具调用和流式输出中还原原值。保留网络结构，按会话加盐，支持自定义词条列表。仅支持 Anthropic Messages 格式；其他格式除非被排除，否则会被拒绝。"
         }
       }
+    },
+    {
+      "id": "wiretap",
+      "name": "Wiretap",
+      "description": "Records what actually goes to Anthropic and what comes back, after your privacy plugin and before it restores, without changing the traffic. Writes a local, rotating log; the companion app cpa-wiretap shows it live by Claude Code session, with pseudonyms, tool calls and prompt-cache breaks. Records nothing until you set a priority.",
+      "author": "ToS0",
+      "repository": "https://github.com/ToS0/cpa-wiretap",
+      "homepage": "https://github.com/ToS0/cpa-wiretap",
+      "license": "MIT",
+      "tags": [
+        "observability",
+        "logging",
+        "privacy",
+        "interceptor"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "记录实际发往 Anthropic 以及返回的内容：位于隐私插件之后、还原之前，且不改动流量。写入本地轮转日志；配套应用 cpa-wiretap 按 Claude Code 会话实时显示，包括假名、工具调用和提示缓存中断。在设置 priority 之前不记录任何内容。"
+        }
+      }
     }
   ]
 }

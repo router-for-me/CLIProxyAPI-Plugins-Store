@@ -5122,6 +5122,22 @@
           "description": "将 muse2api 边车服务接入 CLIProxyAPI 的桥接插件，支持 Muse Spark 对话/Responses/Messages（思维链流、会话缓存、多模态附件、工具调用、结构化输出、MCP 代理）以及 Muse Image 图像生成与编辑。"
         }
       }
+    },
+    {
+      "id": "qwen-alibaba",
+      "name": "Qwen/Alibaba Cloud",
+      "description": "API-key provider for QwenCloud and Alibaba Cloud Model Studio (Token Plan and PAYG): live model discovery, reasoning support, optional OAuth for official Token Plan limits, and local usage fallback.",
+      "author": "l0w3l",
+      "repository": "https://github.com/l0w3l/cliproxyapi-qwencloud-provider",
+      "logo": "https://raw.githubusercontent.com/l0w3l/cliproxyapi-qwencloud-provider/main/logo.svg",
+      "homepage": "https://github.com/l0w3l/cliproxyapi-qwencloud-provider",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Qwen",
+        "Alibaba Cloud",
+        "API Key"
+      ]
     }
   ]
 }

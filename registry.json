@@ -5122,6 +5122,26 @@
           "description": "将 muse2api 边车服务接入 CLIProxyAPI 的桥接插件，支持 Muse Spark 对话/Responses/Messages（思维链流、会话缓存、多模态附件、工具调用、结构化输出、MCP 代理）以及 Muse Image 图像生成与编辑。"
         }
       }
+    },
+    {
+      "id": "pseudonymizer",
+      "name": "Pseudonymizer",
+      "description": "Replaces host names, networks, addresses, paths, people, customers and secrets in Claude Code requests with stable pseudonyms of the same shape and restores the originals in answers, tool calls and streams. Keeps the network structure, salts per conversation, takes your own term list. Anthropic Messages format only; other formats are refused unless you exempt them.",
+      "author": "ToS0",
+      "repository": "https://github.com/ToS0/cpa-plugin-pseudonymizer",
+      "homepage": "https://github.com/ToS0/cpa-plugin-pseudonymizer",
+      "license": "MIT",
+      "tags": [
+        "privacy",
+        "security",
+        "pseudonymization",
+        "interceptor"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "把 Claude Code 请求中的主机名、网段、地址、路径、人名、客户名和密钥替换为形状相同的稳定假名，并在回答、工具调用和流式输出中还原原值。保留网络结构，按会话加盐，支持自定义词条列表。仅支持 Anthropic Messages 格式；其他格式除非被排除，否则会被拒绝。"
+        }
+      }
     }
   ]
 }

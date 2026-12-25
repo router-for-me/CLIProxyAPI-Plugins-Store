@@ -5124,6 +5124,27 @@
       }
     },
     {
+      "id": "qwen-alibaba",
+      "name": "Qwen/Alibaba Cloud",
+      "description": "API-key provider for QwenCloud and Alibaba Cloud Model Studio (Token Plan and PAYG): live model discovery, reasoning support, optional OAuth for official Token Plan limits, and local usage fallback.",
+      "author": "l0w3l",
+      "repository": "https://github.com/l0w3l/cliproxyapi-qwencloud-provider",
+      "logo": "https://raw.githubusercontent.com/l0w3l/cliproxyapi-qwencloud-provider/main/logo.svg",
+      "homepage": "https://github.com/l0w3l/cliproxyapi-qwencloud-provider",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Qwen",
+        "Alibaba Cloud",
+        "API Key"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "QwenCloud 与阿里云百炼（Model Studio）的 API Key 提供商（Token Plan 与按量付费）：实时模型发现、推理支持、可选 OAuth 获取官方 Token Plan 额度，以及本地用量回退。"
+        }
+      }
+    },
+    {
       "id": "pseudonymizer",
       "name": "Pseudonymizer",
       "description": "Replaces host names, networks, addresses, paths, people, customers and secrets in Claude Code requests with stable pseudonyms of the same shape and restores the originals in answers, tool calls and streams. Keeps the network structure, salts per conversation, takes your own term list. Anthropic Messages format only; other formats are refused unless you exempt them.",

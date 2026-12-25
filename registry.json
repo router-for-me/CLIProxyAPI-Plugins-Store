@@ -5124,6 +5124,28 @@
       }
     },
     {
+      "id": "omc-opencode-zen-free-oauth",
+      "name": "OpenCode Zen Free OAuth",
+      "description": "OpenCode Zen free-model provider for CLIProxyAPI that signs in with a personal OpenCode OAuth device flow, sends OpenCode Desktop 2.6.7 requests, aliases agent tool names for agents, and finishes truncated SSE streams gracefully.",
+      "author": "Atamg1994",
+      "version": "0.2.0",
+      "repository": "https://github.com/Atamg1994/omc-opencode-zen-free-oauth",
+      "logo": "https://raw.githubusercontent.com/Atamg1994/omc-opencode-zen-free-oauth/main/assets/logo.png",
+      "homepage": "https://github.com/Atamg1994/omc-opencode-zen-free-oauth",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OpenCode",
+        "OAuth",
+        "Free"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "面向 CLIProxyAPI 的 OpenCode Zen 免费模型提供商插件：通过个人 OpenCode OAuth 设备码登录，模拟 OpenCode Desktop 2.6.7 请求，支持工具名映射以及 SSE 流中断的优雅收尾。"
+        }
+      }
+    },
+    {
       "id": "qwen-alibaba",
       "name": "Qwen/Alibaba Cloud",
       "description": "API-key provider for QwenCloud and Alibaba Cloud Model Studio (Token Plan and PAYG): live model discovery, reasoning support, optional OAuth for official Token Plan limits, and local usage fallback.",

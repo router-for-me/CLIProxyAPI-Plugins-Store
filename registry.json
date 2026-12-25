@@ -5122,6 +5122,24 @@
           "description": "将 muse2api 边车服务接入 CLIProxyAPI 的桥接插件，支持 Muse Spark 对话/Responses/Messages（思维链流、会话缓存、多模态附件、工具调用、结构化输出、MCP 代理）以及 Muse Image 图像生成与编辑。"
         }
       }
+    },
+    {
+      "id": "cpa-reset-keeper",
+      "name": "Reset Keeper",
+      "description": "Claims banked Claude usage resets a few minutes before they expire. Saves the request ID before each claim, skips accounts with nothing to reset, and only logs its decisions until you switch claiming on.",
+      "author": "Skeptomenos",
+      "repository": "https://github.com/Skeptomenos/cpa-reset-keeper",
+      "homepage": "https://github.com/Skeptomenos/cpa-reset-keeper",
+      "license": "MIT",
+      "tags": [
+        "Claude",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "在已存的 Claude 用量重置到期前几分钟自动使用。每次使用前先保存请求 ID，跳过无需重置的账号；在您开启自动使用之前，只记录判断结果。"
+        }
+      }
     }
   ]
 }

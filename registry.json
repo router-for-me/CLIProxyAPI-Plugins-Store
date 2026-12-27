@@ -5083,10 +5083,10 @@
     },
     {
       "id": "cpa-qwenwork",
-      "name": "CPA QwenWork",
-      "description": "Native QwenWork provider for CLIProxyAPI with OAuth device login, local client-session import, dynamic model discovery, streaming tools and images, quota lookup, and enterprise shared-quota support. Ships macOS, Linux and Windows builds (amd64 and arm64).",
+      "name": "QwenWork",
+      "description": "Native QwenWork provider for CLIProxyAPI with OAuth device login, local client-session import, dynamic model discovery, streaming tools and images, quota lookup, enterprise shared-quota support, and a standalone account management panel. Ships macOS, Linux and Windows builds (amd64 and arm64).",
       "author": "MrLiuGangQiang",
-      "version": "0.2.0",
+      "version": "0.3.1",
       "repository": "https://github.com/MrLiuGangQiang/cpa-qwenwork-plugin",
       "logo": "https://raw.githubusercontent.com/MrLiuGangQiang/cpa-qwenwork-plugin/main/assets/icon.png",
       "homepage": "https://github.com/MrLiuGangQiang/cpa-qwenwork-plugin",
@@ -5098,7 +5098,7 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "将千问办公（QwenWork）接入 CLIProxyAPI：支持 OAuth 设备码登录、本机客户端登录态导入、按账号动态发现模型、流式与工具调用、图片输入、额度查询和企业共享额度池展示，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
+          "description": "将千问办公（QwenWork）接入 CLIProxyAPI：支持 OAuth 设备码登录、本机客户端登录态导入、按账号动态发现模型、流式与工具调用、图片输入、额度查询、企业共享额度池展示，以及独立账号管理面板，提供 macOS / Linux / Windows 的 amd64 与 arm64 构建。"
         }
       }
     },

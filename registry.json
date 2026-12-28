@@ -5211,7 +5211,7 @@
       "name": "Decisions – Multi-Provider",
       "description": "Use OpenRouter, DecisionsAPI.pro and OpenAI Decisions-compatible endpoints via /v1/decisions. Choose models per credential. Includes an optional System One adapter.",
       "author": "ZepiGit",
-      "repository": "https://github.com/ZepiGit/cpa-plugin-decisions",
+      "repository": "https://github.com/ZepiGit/cpa-decisions-plugin",
       "license": "MIT",
       "tags": [
         "Provider",

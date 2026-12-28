@@ -5205,6 +5205,26 @@
           "description": "记录实际发往 Anthropic 以及返回的内容：位于隐私插件之后、还原之前，且不改动流量。写入本地轮转日志；配套应用 cpa-wiretap 按 Claude Code 会话实时显示，包括假名、工具调用和提示缓存中断。在设置 priority 之前不记录任何内容。"
         }
       }
+    },
+    {
+      "id": "overage-guard",
+      "name": "Overage Guard",
+      "description": "Helps prevent paid extra usage (API-billed credits) on Claude accounts. When Anthropic's rate-limit headers show an account's included usage is used up, requests skip it until the reset and go to another account. Fable's weekly limit is handled separately, so other models keep working. Never disables or changes an account.",
+      "author": "rudironsoni",
+      "repository": "https://github.com/rudironsoni/cpa-plugin-overage-guard",
+      "homepage": "https://github.com/rudironsoni/cpa-plugin-overage-guard",
+      "license": "MIT",
+      "tags": [
+        "claude",
+        "quota",
+        "extra-usage",
+        "cost"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "帮助避免 Claude 账号产生付费的额外用量（按 API 计费的额度）。当 Anthropic 的限流响应头显示账号的套餐内用量已用尽时，请求会跳过该账号直至重置，并转到其他账号。Fable 的每周限额单独处理，其他模型可继续使用。不会禁用或修改任何账号。"
+        }
+      }
     }
   ]
 }

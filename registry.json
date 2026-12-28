@@ -5208,20 +5208,21 @@
     },
     {
       "id": "openrouter-decisions",
-      "name": "OpenRouter Decisions",
-      "description": "Serves OpenRouter decision models through /v1/decisions with per-credential model selection, Jev image inputs, Raven trajectory evidence and an optional System One adapter.",
+      "name": "Decisions – Multi-Provider",
+      "description": "Use OpenRouter, DecisionsAPI.pro and OpenAI Decisions-compatible endpoints via /v1/decisions. Choose models per credential. Includes an optional System One adapter.",
       "author": "ZepiGit",
-      "repository": "https://github.com/ZepiGit/cpa-plugin-openrouter-decisions",
+      "repository": "https://github.com/ZepiGit/cpa-plugin-decisions",
       "license": "MIT",
       "tags": [
         "Provider",
         "Executor",
         "OpenRouter",
+        "DecisionsAPI.pro",
         "Decisions"
       ],
       "locales": {
         "zh-CN": {
-          "description": "通过 /v1/decisions 接入 OpenRouter 决策模型，支持按凭据选择模型、Jev 图像输入、Raven 轨迹证据和可选的 System One 适配器。"
+          "description": "通过 /v1/decisions 接入 OpenRouter、DecisionsAPI.pro 和兼容 OpenAI Decisions 的服务。支持按凭据选择模型，并提供可选的 System One 适配器。"
         }
       }
     }

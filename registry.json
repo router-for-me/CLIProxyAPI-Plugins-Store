@@ -4347,7 +4347,7 @@
     {
       "id": "client-usage",
       "name": "CPA Client Usage",
-      "description": "Tracks usage by client API key, provider, model and upstream account. Includes Token and call trends, rankings, SQLite history, and CSV export.",
+      "description": "API key usage analytics for CLIProxyAPI. Compare token usage, calls, success rates and latency by client, model, provider or upstream account. Includes rankings, SQLite history and CSV export.",
       "author": "XuPaoYe",
       "repository": "https://github.com/XuPaoYe/cpa-client-usage",
       "logo": "https://raw.githubusercontent.com/XuPaoYe/cpa-client-usage/main/assets/logo.png",
@@ -4355,12 +4355,20 @@
       "license": "MIT",
       "tags": [
         "usage",
-        "analytics"
+        "analytics",
+        "api-key",
+        "token",
+        "dashboard"
       ],
       "locales": {
         "zh-CN": {
-          "name": "客户端 Key 用量统计",
-          "description": "按客户端 Key、供应商、模型和上游账号统计 Token 与调用次数，提供趋势、排行、SQLite 历史和 CSV 导出。"
+          "name": "API Key 用量统计与 Token 排行",
+          "description": "查看客户端 Key 用量统计，按模型、供应商和上游账号对比 Token 消耗、调用次数、成功率和平均耗时。支持每日趋势、SQLite 历史和 CSV 导出。",
+          "tags": [
+            "Token 统计",
+            "Token 用量排行",
+            "调用统计"
+          ]
         }
       }
     },

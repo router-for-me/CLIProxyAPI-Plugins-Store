@@ -5214,6 +5214,19 @@
           "description": "记录实际发往 Anthropic 以及返回的内容：位于隐私插件之后、还原之前，且不改动流量。写入本地轮转日志；配套应用 cpa-wiretap 按 Claude Code 会话实时显示，包括假名、工具调用和提示缓存中断。在设置 priority 之前不记录任何内容。"
         }
       }
+    },
+    {
+      "id": "router-studio",
+      "name": "Router Studio",
+      "description": "Visual editor for CLIProxy's native routers: a graph of routers, models and logins, with reviewable, undoable edits. Management-only; it never sees a model request.",
+      "author": "Adrián Cancio",
+      "repository": "https://github.com/adrian-cancio/cliproxy-router-studio",
+      "homepage": "https://github.com/adrian-cancio/cliproxy-router-studio",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Router"
+      ]
     }
   ]
 }

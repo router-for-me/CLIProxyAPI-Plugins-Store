@@ -5214,6 +5214,28 @@
           "description": "记录实际发往 Anthropic 以及返回的内容：位于隐私插件之后、还原之前，且不改动流量。写入本地轮转日志；配套应用 cpa-wiretap 按 Claude Code 会话实时显示，包括假名、工具调用和提示缓存中断。在设置 priority 之前不记录任何内容。"
         }
       }
+    },
+    {
+      "id": "cpa-awsquick",
+      "name": "Amazon Quick (AWS Quick)",
+      "description": "Adds Amazon Quick as a provider: 4-mode OAuth (Social / Enterprise / Gateway / Social-Gateway), Claude Messages passthrough, client tool bridging, quota and scheduler support.",
+      "author": "patch7337",
+      "repository": "https://github.com/patch7337/cpa-awsquick",
+      "logo": "https://raw.githubusercontent.com/patch7337/cpa-awsquick/main/logo.png",
+      "homepage": "https://github.com/patch7337/cpa-awsquick",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Claude",
+        "OAuth",
+        "Quota",
+        "Scheduler"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "接入 Amazon Quick 的提供方插件：Social / Enterprise / Gateway / Social-Gateway 四种 OAuth 模式，Claude Messages 原生直通，客户端工具桥接，配额与调度支持。"
+        }
+      }
     }
   ]
 }

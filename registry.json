@@ -5233,6 +5233,24 @@
           "description": "通过 /v1/decisions 接入 OpenRouter 和其他兼容 OpenAI Decisions 的服务。可在管理中心按连接管理 Base URL、API 密钥和模型，并提供可选的 System One 适配器。"
         }
       }
+    },
+    {
+      "id": "router-studio",
+      "name": "Router Studio",
+      "description": "Visual editor for CLIProxy's native routers: a graph of routers, models and logins, with reviewable, undoable edits. Management-only; it never sees a model request.",
+      "author": "Adrián Cancio",
+      "repository": "https://github.com/adrian-cancio/cliproxy-router-studio",
+      "homepage": "https://github.com/adrian-cancio/cliproxy-router-studio",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Router"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "以图形方式可视化编辑 CLIProxy 的原生路由器：路由器、模型与登录关系的图谱，编辑可审查、可撤销。仅用于管理，从不接触模型请求。"
+        }
+      }
     }
   ]
 }

@@ -5214,6 +5214,25 @@
           "description": "记录实际发往 Anthropic 以及返回的内容：位于隐私插件之后、还原之前，且不改动流量。写入本地轮转日志；配套应用 cpa-wiretap 按 Claude Code 会话实时显示，包括假名、工具调用和提示缓存中断。在设置 priority 之前不记录任何内容。"
         }
       }
+    },
+    {
+      "id": "openrouter-decisions",
+      "name": "Decisions – Multi-Provider",
+      "description": "Use OpenRouter and other OpenAI Decisions-compatible providers via /v1/decisions. Manage base URLs, API keys and models per connection in the Management Center. Includes an optional System One adapter.",
+      "author": "ZepiGit",
+      "repository": "https://github.com/ZepiGit/cpa-decisions-plugin",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Executor",
+        "OpenRouter",
+        "Decisions"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过 /v1/decisions 接入 OpenRouter 和其他兼容 OpenAI Decisions 的服务。可在管理中心按连接管理 Base URL、API 密钥和模型，并提供可选的 System One 适配器。"
+        }
+      }
     }
   ]
 }

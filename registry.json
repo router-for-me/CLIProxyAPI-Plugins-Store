@@ -5251,6 +5251,147 @@
           "description": "以图形方式可视化编辑 CLIProxy 的原生路由器：路由器、模型与登录关系的图谱，编辑可审查、可撤销。仅用于管理，从不接触模型请求。"
         }
       }
+    },
+    {
+      "id": "provider-opendesign-go",
+      "name": "OpenDesign Go Provider",
+      "description": "Link OpenDesign Go with a device code. View available models, workspace balances and 5-hour and weekly quotas.",
+      "author": "XiaoXi",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Quota",
+        "OpenDesign"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过设备授权接入 OpenDesign Go，动态同步模型目录，按工作区查询余额、5 小时及每周额度。"
+        },
+        "zh-TW": {
+          "description": "以裝置碼連結 OpenDesign Go，查看可用模型、工作區餘額、每 5 小時及每週額度。"
+        },
+        "ru": {
+          "description": "Подключение OpenDesign Go по коду устройства. Доступные модели, баланс рабочего пространства и лимиты на 5 часов и на неделю."
+        },
+        "vi": {
+          "description": "Kết nối OpenDesign Go bằng mã thiết bị. Xem mô hình, số dư không gian làm việc và hạn mức 5 giờ, hằng tuần."
+        },
+        "ko": {
+          "description": "기기 코드로 OpenDesign Go에 연결하고 모델 목록, 워크스페이스 잔액, 5시간 및 주간 한도를 확인합니다."
+        },
+        "tr": {
+          "description": "OpenDesign Go’ya cihaz koduyla bağlanın. Modelleri, çalışma alanı bakiyesini, 5 saatlik ve haftalık kotaları görün."
+        }
+      },
+      "repository": "https://github.com/yanranxiaoxi/cpa-plugin-provider-opendesign-go",
+      "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-provider-opendesign-go/main/assets/logo.png"
+    },
+    {
+      "id": "provider-sensenova-token-plan",
+      "name": "SenseNova Token Plan Provider",
+      "description": "Use a SenseNova Token Plan API key for China. Link the console to view general and dedicated credits alongside the model list.",
+      "author": "XiaoXi",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "API Key",
+        "Quota",
+        "SenseNova"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过 API Key 接入商汤日日新 SenseNova Token Plan（中国版），动态同步模型目录，关联控制台后可查询通用积分和专属积分。"
+        },
+        "zh-TW": {
+          "description": "以商湯日日新 SenseNova Token Plan 中國站 API 金鑰接入。連結控制台後可查看通用與專屬點數。"
+        },
+        "ru": {
+          "description": "Доступ к моделям SenseNova Token Plan (Китай) по API-ключу. Подключите консоль для просмотра общих и специальных кредитов."
+        },
+        "vi": {
+          "description": "Dùng khóa API của SenseNova Token Plan tại Trung Quốc. Liên kết bảng điều khiển để xem tín dụng chung và riêng."
+        },
+        "ko": {
+          "description": "중국 SenseNova Token Plan API 키로 모델을 사용합니다. 콘솔을 연결하면 일반 및 전용 크레딧을 확인할 수 있습니다."
+        },
+        "tr": {
+          "description": "SenseNova Token Plan (Çin) modellerine API anahtarıyla erişin. Genel ve özel kredileri görmek için konsolu bağlayın."
+        }
+      },
+      "repository": "https://github.com/yanranxiaoxi/cpa-plugin-provider-sensenova-token-plan",
+      "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-provider-sensenova-token-plan/main/assets/logo.png"
+    },
+    {
+      "id": "provider-vercel-token-pass",
+      "name": "Vercel Token Pass Provider",
+      "description": "Use a Vercel Token Pass API key to list plan models and check 5-hour and billing-cycle quotas where permitted.",
+      "author": "XiaoXi",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "API Key",
+        "Quota",
+        "Vercel"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过 API Key 接入 Vercel Token Pass，动态同步模型目录，仅展示套餐模型，按密钥权限查询 5 小时及账期额度。"
+        },
+        "zh-TW": {
+          "description": "使用 Vercel Token Pass API 金鑰，只列出方案涵蓋的模型，並依權限查看每 5 小時及每個帳單週期的額度。"
+        },
+        "ru": {
+          "description": "Модели тарифа Vercel Token Pass по API-ключу. При наличии прав доступны лимиты на 5 часов и расчётный период."
+        },
+        "vi": {
+          "description": "Dùng khóa API Vercel Token Pass để xem mô hình trong gói và hạn mức 5 giờ, chu kỳ thanh toán nếu được cấp quyền."
+        },
+        "ko": {
+          "description": "Vercel Token Pass API 키로 요금제 모델을 조회하고 권한에 따라 5시간 및 결제 주기별 한도를 확인합니다."
+        },
+        "tr": {
+          "description": "Vercel Token Pass API anahtarıyla plan modellerini listeleyin. Yetkiniz varsa 5 saatlik ve fatura dönemi kotalarını görün."
+        }
+      },
+      "repository": "https://github.com/yanranxiaoxi/cpa-plugin-provider-vercel-token-pass",
+      "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-provider-vercel-token-pass/main/assets/logo.png"
+    },
+    {
+      "id": "provider-openkodo",
+      "name": "OpenKodo Provider",
+      "description": "Connect OpenKodo with a device code or API key. View chat models in your plan and 5-hour, weekly and billing-cycle quotas.",
+      "author": "XiaoXi",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Device Code",
+        "API Key",
+        "Quota",
+        "OpenKodo"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "通过设备码或 API Key 接入 OpenKodo，动态同步模型目录，按套餐筛选对话模型，查询 5 小时、每周及账期额度。"
+        },
+        "zh-TW": {
+          "description": "以裝置碼或 API 金鑰連結 OpenKodo，查看方案內的對話模型與每 5 小時、每週及帳單週期額度。"
+        },
+        "ru": {
+          "description": "Подключение OpenKodo по коду устройства или API-ключу. Чат-модели тарифа и лимиты на 5 часов, неделю и расчётный период."
+        },
+        "vi": {
+          "description": "Kết nối OpenKodo bằng mã thiết bị hoặc khóa API. Xem mô hình trò chuyện trong gói và hạn mức 5 giờ, hằng tuần, chu kỳ thanh toán."
+        },
+        "ko": {
+          "description": "기기 코드 또는 API 키로 OpenKodo에 연결하고 요금제의 채팅 모델과 5시간, 주간, 결제 주기별 한도를 확인합니다."
+        },
+        "tr": {
+          "description": "OpenKodo’ya cihaz kodu veya API anahtarıyla bağlanın. Plandaki sohbet modellerini ve 5 saatlik, haftalık ve fatura dönemi kotalarını görün."
+        }
+      },
+      "repository": "https://github.com/yanranxiaoxi/cpa-plugin-provider-openkodo",
+      "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-provider-openkodo/main/assets/logo.png"
     }
   ]
 }

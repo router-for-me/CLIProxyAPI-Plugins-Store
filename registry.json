@@ -5392,6 +5392,41 @@
       },
       "repository": "https://github.com/yanranxiaoxi/cpa-plugin-provider-openkodo",
       "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-provider-openkodo/main/assets/logo.png"
+    },
+    {
+      "id": "keycordon",
+      "name": "KeyCordon",
+      "description": "Mask detected secrets before sending requests to the model. Restore them in replies, including streams.",
+      "author": "XiaoXi",
+      "license": "Apache-2.0",
+      "tags": [
+        "Security",
+        "Privacy",
+        "Interceptor",
+        "KeyCordon"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "将 AI 请求中检测到的密钥替换为占位符，在普通和流式响应中还原。"
+        },
+        "zh-TW": {
+          "description": "將 AI 請求中偵測到的金鑰替換為佔位符，在一般和串流回應中還原。"
+        },
+        "ru": {
+          "description": "Заменяет секреты в запросах к ИИ маркерами и восстанавливает их в обычных и потоковых ответах."
+        },
+        "vi": {
+          "description": "Thay thông tin bí mật trong yêu cầu AI bằng ký hiệu và khôi phục trong phản hồi thường hoặc truyền luồng."
+        },
+        "ko": {
+          "description": "AI 요청에서 감지된 비밀 정보를 자리표시자로 바꾸고 일반 및 스트리밍 응답에서 복원합니다."
+        },
+        "tr": {
+          "description": "Yapay zekâ isteklerinde saptanan gizli bilgileri yer tutucularla değiştirir ve normal veya akışlı yanıtlarda geri yükler."
+        }
+      },
+      "repository": "https://github.com/yanranxiaoxi/cpa-plugin-keycordon",
+      "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-keycordon/main/assets/logo.png"
     }
   ]
 }

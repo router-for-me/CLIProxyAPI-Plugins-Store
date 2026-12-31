@@ -6,7 +6,7 @@
       "name": "CPA AiWork",
       "description": "AiWork (DTCoder) provider plugin for CLIProxyAPI: device-code browser login with token, router-key and auth-pool validation, CN/Overseas login capture, OAuth token rotation, OpenAI-compatible gateway forwarding, quota snapshots, daily auto check-in scheduling (CN site), account profile backfill, JSON account transfer, and a built-in control panel.",
       "author": "nuoyazhizhou",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "repository": "https://github.com/nuoyazhizhou/cpa-aiwork",
       "logo": "https://avatars.githubusercontent.com/u/36984934?s=64&v=4",
       "homepage": "https://github.com/nuoyazhizhou/cpa-aiwork",

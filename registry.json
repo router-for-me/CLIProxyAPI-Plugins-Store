@@ -5427,6 +5427,28 @@
       },
       "repository": "https://github.com/yanranxiaoxi/cpa-plugin-keycordon",
       "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-keycordon/main/assets/logo.png"
+    },
+    {
+      "id": "cpa-awsquick",
+      "name": "Amazon Quick (AWS Quick)",
+      "description": "Adds Amazon Quick as a provider: 4-mode OAuth (Social / Enterprise / Gateway / Social-Gateway), Claude Messages passthrough, client tool bridging, quota and scheduler support.",
+      "author": "patch7337",
+      "repository": "https://github.com/patch7337/cpa-awsquick",
+      "logo": "https://raw.githubusercontent.com/patch7337/cpa-awsquick/main/logo.png",
+      "homepage": "https://github.com/patch7337/cpa-awsquick",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Claude",
+        "OAuth",
+        "Quota",
+        "Scheduler"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "接入 Amazon Quick 的提供方插件：Social / Enterprise / Gateway / Social-Gateway 四种 OAuth 模式，Claude Messages 原生直通，客户端工具桥接，配额与调度支持。"
+        }
+      }
     }
   ]
 }

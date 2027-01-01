@@ -5427,6 +5427,17 @@
       },
       "repository": "https://github.com/yanranxiaoxi/cpa-plugin-keycordon",
       "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-keycordon/main/assets/logo.png"
+    },
+    {
+      "id": "account-transfer",
+      "name": "CPA Account Transfer",
+      "description": "Export selected file-backed accounts and preview imports between signed-in CPA dashboards. Native dashboard requires a matching bridge. Exports are unencrypted.",
+      "author": "kazimshah39",
+      "repository": "https://github.com/kazimshah39/cpa-plugin-account-transfer",
+      "tags": [
+        "management",
+        "migration"
+      ]
     }
   ]
 }

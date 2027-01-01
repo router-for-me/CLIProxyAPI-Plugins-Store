@@ -5427,6 +5427,22 @@
       },
       "repository": "https://github.com/yanranxiaoxi/cpa-plugin-keycordon",
       "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-keycordon/main/assets/logo.png"
+    },
+    {
+      "id": "usage-routing",
+      "name": "Usage Routing",
+      "description": "Routes new conversations across several Claude and Codex subscriptions by their real 5-hour and weekly usage, with per-account limits, pacing and a dashboard page. Requires the usage-routing controller, a small service that runs beside CLIProxyAPI (see the README).",
+      "author": "fionn77",
+      "repository": "https://github.com/fionn77/cliproxy-usage-routing",
+      "homepage": "https://github.com/fionn77/cliproxy-usage-routing",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Quota",
+        "Scheduler",
+        "Claude",
+        "Codex"
+      ]
     }
   ]
 }

@@ -5427,6 +5427,24 @@
       },
       "repository": "https://github.com/yanranxiaoxi/cpa-plugin-keycordon",
       "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-keycordon/main/assets/logo.png"
+    },
+    
+      {
+      "id": "cpa-clean-router",
+      "name": "CPA Clean Router",
+      "description": "Soft-priority clean/dirty Codex account scheduler for CLIProxyAPI that preserves native priority, weighted-round-robin, and session-affinity.",
+      "author": "dingjiai",
+      "repository": "https://github.com/dingjiai/cpa-clean-router",
+      "homepage": "https://github.com/dingjiai/cpa-clean-router",
+      "logo": "https://raw.githubusercontent.com/dingjiai/cpa-clean-router/main/logo.svg",
+      "license": "MIT",
+      "tags": ["Scheduler", "Codex", "Routing"],
+      "locales": {
+        "zh-CN": {
+          "name": "Codex 干净/脏号分流调度",
+          "description": "按请求模型将 Codex 账号做干净/脏号软优先分流，无损保留 CPA 原生 priority、加权轮询与 session-affinity，优先组耗尽自动回落，内置 12h 巡检与两次复测防抖。"
+        }
+      }
     }
   ]
 }

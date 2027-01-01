@@ -2,6 +2,29 @@
   "schema_version": 1,
   "plugins": [
     {
+      "id": "cpa-aiwork",
+      "name": "CPA AiWork",
+      "description": "AiWork (DTCoder) provider plugin for CLIProxyAPI: device-code browser login with token, router-key and auth-pool validation, CN/Overseas login capture, OAuth token rotation, OpenAI-compatible gateway forwarding, quota snapshots, daily auto check-in scheduling (CN site), account profile backfill, JSON account transfer, and a built-in control panel.",
+      "author": "nuoyazhizhou",
+      "version": "0.3.13",
+      "repository": "https://github.com/nuoyazhizhou/cpa-aiwork",
+      "logo": "https://avatars.githubusercontent.com/u/36984934?s=64&v=4",
+      "homepage": "https://github.com/nuoyazhizhou/cpa-aiwork",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Check-in",
+        "AiWork",
+        "DTCoder"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "AiWork（DTCoder）provider 插件：设备码浏览器登录（含 token 校验、Router Key 换取与入池确认）、CN/海外站点登录态捕获、OAuth 令牌轮换与续期、OpenAI 兼容网关转发、额度快照、每日自动签到（国内站点）、账号资料回填（昵称/脱敏邮箱/手机号）、JSON 账号批量导入导出，并内置 WorkBuddy 风格控制面板。"
+        }
+      }
+    },
+    {
       "id": "jshandler",
       "name": "JS Handler",
       "description": "A CLIProxyAPI plugin that executes external JavaScript scripts to intercept and modify requests, responses, and streaming chunks using the Goja VM engine.",

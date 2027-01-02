@@ -5237,7 +5237,7 @@
     {
       "id": "router-studio",
       "name": "Router Studio",
-      "description": "Visual editor for CLIProxy's native routers: a graph of routers, models and logins, with reviewable, undoable edits. Management-only; it never sees a model request.",
+      "description": "Visual editor for CLIProxy's native routers: a graph of routers, models and logins with reviewable, undoable edits, backup order, account status and a Test button that sends one short request when clicked. It never changes a request; optional live traffic, off by default, declares the usage capability and counts records in memory.",
       "author": "Adrián Cancio",
       "repository": "https://github.com/adrian-cancio/cliproxy-router-studio",
       "homepage": "https://github.com/adrian-cancio/cliproxy-router-studio",

@@ -5491,6 +5491,21 @@
           "description": "接入 Amazon Quick 的提供方插件：Social / Enterprise / Gateway / Social-Gateway 四种 OAuth 模式，Claude Messages 原生直通，客户端工具桥接，配额与调度支持。"
         }
       }
+    },
+    {
+      "id": "mcloud",
+      "name": "China Mobile Cloud AI (MClaw) Provider",
+      "description": "Adds China Mobile Cloud AI (MClaw) as an OpenAI-compatible provider with streaming chat completions, reasoning content, per-request thinking control, and automatic account-level model switching.",
+      "author": "hc990275",
+      "repository": "https://github.com/hc990275/cpa-plugin-mcloud",
+      "homepage": "https://github.com/hc990275/cpa-plugin-mcloud",
+      "license": "MIT",
+      "tags": ["Provider", "MClaw", "China Mobile Cloud", "Streaming", "Reasoning"],
+      "locales": {
+        "zh-CN": {
+          "description": "将中国移动云盘 AI（MClaw）接入为 OpenAI 兼容 provider，支持流式对话、思考内容输出、按请求控制思考开关，以及账号级模型自动切换。"
+        }
+      }
     }
   ]
 }
